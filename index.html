@@ -412,6 +412,156 @@ dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);
 @keyframes check{to{stroke-dashoffset:0}}
 .enviado p{color:var(--tinta-2);max-width:42ch;margin:0 auto 10px}
 
+/* ---------- Qual é a sua situação: pastas de processo ---------- */
+.comeco{background:var(--marmore);overflow:hidden}
+.pasta{display:grid;grid-template-columns:minmax(250px,340px) minmax(0,1fr);align-items:start}
+.abas{list-style:none;margin:0;padding:26px 0 0;display:grid;gap:6px;position:relative;z-index:1}
+.aba{width:100%;display:grid;grid-template-columns:34px 1fr;align-items:center;gap:10px;text-align:left;border:0;cursor:pointer;font:500 15.5px/1.35 var(--sans);color:var(--tinta-2);background:#DDD6CC;padding:15px 18px 15px 16px;border-radius:6px 0 0 6px;box-shadow:inset 0 -1px 0 rgba(126,82,51,.16);transition:background .3s,color .3s,transform .4s var(--ease),box-shadow .3s}
+.aba b{font:400 1.1rem/1 var(--serif-d);color:var(--cobre-escuro)}
+.aba:hover{background:#E8E2D9;color:var(--tinta);transform:translateX(6px)}
+.aba[aria-selected="true"]{background:#FFFDF9;color:var(--tinta);transform:translateX(16px);box-shadow:-8px 6px 18px rgba(34,17,13,.08)}
+.aba[aria-selected="true"] b{color:var(--bordo)}
+.aba:focus-visible{outline:2px solid var(--cobre);outline-offset:2px}
+.folha{position:relative;background:#FFFDF9;min-height:600px;padding:clamp(40px,4.5vw,60px) clamp(28px,4.5vw,64px) clamp(34px,4vw,50px) clamp(64px,7.5vw,104px);border-radius:2px;box-shadow:0 1px 0 #E7E0D5,0 3px 0 #FBF8F3,0 4px 0 #E3DBCF,0 6px 0 #F7F3EC,0 7px 0 #DED5C8,0 34px 60px -24px rgba(34,17,13,.3)}
+.folha::before{content:"";position:absolute;top:0;bottom:0;left:clamp(40px,4.8vw,66px);width:1px;background:rgba(107,20,25,.42);box-shadow:4px 0 0 rgba(107,20,25,.16)}
+.folha:focus-visible{outline:2px solid var(--cobre);outline-offset:4px}
+.clipe{position:absolute;top:-26px;right:clamp(36px,8%,96px);width:30px;height:84px;color:var(--cobre);filter:drop-shadow(1px 2px 1.5px rgba(34,17,13,.3));z-index:2}
+.folha-in{animation:folha .6s var(--ease) both}
+@keyframes folha{from{opacity:0;transform:translateX(26px)}}
+.folha-n{font:600 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cobre-escuro);margin:0 0 16px}
+.folha h3{font:400 clamp(1.8rem,3vw,2.6rem)/1.1 var(--serif-d);margin:0 0 10px;max-width:20ch;text-wrap:balance}
+.folha-area{font:italic 400 1.12rem/1.4 var(--serif);color:var(--bordo);margin:0 0 32px}
+.folha-grade{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,52px)}
+.folha h4{font:600 12.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--tinta-2);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--linha-clara)}
+.folha-passo{margin:0;line-height:1.75}
+.separar{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.separar label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:7px 0;line-height:1.45}
+.separar input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:0;border:1.5px solid var(--cobre);border-radius:3px;display:grid;place-items:center;background:#fff;cursor:pointer;transition:background .25s,border-color .25s}
+.separar input::after{content:"";width:11px;height:6px;border:solid #fff;border-width:0 0 2px 2px;transform:rotate(-45deg) scale(0);margin-top:-3px;transition:transform .3s var(--ease)}
+.separar input:checked{background:var(--bordo);border-color:var(--bordo)}
+.separar input:checked::after{transform:rotate(-45deg) scale(1)}
+.separar input:checked+span{color:var(--tinta-2);text-decoration:line-through;text-decoration-color:rgba(107,20,25,.45)}
+.separar input:focus-visible{outline:2px solid var(--cobre);outline-offset:2px}
+.progresso{display:flex;align-items:center;gap:14px;margin:16px 0 0;font-size:.92rem;color:var(--tinta-2)}
+.progresso i{flex:1;height:3px;background:var(--linha-clara);position:relative;overflow:hidden}
+.progresso i::after{content:"";position:absolute;inset:0;background:var(--bordo);transform:scaleX(var(--p,0));transform-origin:left;transition:transform .5s var(--ease)}
+.carimbo{display:inline-block;margin:22px 0 0 6px;padding:10px 16px;border:2px solid var(--bordo);border-radius:4px;color:var(--bordo);font:700 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-align:center;transform:rotate(-6deg);opacity:0;visibility:hidden;box-shadow:inset 0 0 0 3px #FFFDF9,inset 0 0 0 4px rgba(107,20,25,.55)}
+.carimbo.on{visibility:visible;opacity:.9;animation:carimbo .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes carimbo{from{opacity:0;transform:rotate(-6deg) scale(1.8)}}
+.folha-pe{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;margin-top:30px;padding-top:26px;border-top:1px dashed rgba(126,82,51,.4)}
+.folha-pe .rostos{margin:0}
+
+/* ---------- Calculadora de prazo recursal ---------- */
+.prazos{background:var(--papel)}
+.calc{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.calc-ctrl{display:grid;gap:32px}
+.calc-ctrl fieldset{border:0;margin:0;padding:0;min-width:0}
+.calc-rot{font:600 12.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--tinta-2);margin:0 0 14px;padding:0;display:flex;gap:12px;align-items:baseline}
+.calc-rot b{font:400 1.35rem/1 var(--serif-d);color:var(--cobre-escuro);letter-spacing:0}
+.recursos{display:grid;gap:8px}
+.recurso{position:relative;display:block;cursor:pointer}
+.recurso input{position:absolute;opacity:0;pointer-events:none}
+.recurso span{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 18px;border:1px solid var(--linha-clara);background:#fff;font-weight:500;transition:border-color .25s,background .25s,color .25s}
+.recurso small{font-size:.86rem;font-weight:400;color:var(--tinta-2);white-space:nowrap;transition:color .25s}
+.recurso:hover span{border-color:var(--cobre)}
+.recurso input:checked+span{background:var(--mogno);border-color:var(--mogno);color:#F3E8DC}
+.recurso input:checked+span small{color:var(--cobre-claro)}
+.recurso input:focus-visible+span{outline:2px solid var(--cobre);outline-offset:2px}
+.calc-data{width:100%;font:400 1.25rem/1.2 var(--serif);padding:14px 16px;border:1px solid var(--linha-clara);background:#fff;color:var(--tinta);border-radius:0}
+.calc-data:focus{outline:2px solid var(--cobre);outline-offset:1px}
+.dobro{display:flex;align-items:flex-start;gap:14px;cursor:pointer;line-height:1.5;color:var(--tinta-2);font-size:.98rem}
+.dobro input{appearance:none;-webkit-appearance:none;flex:none;width:46px;height:26px;border-radius:26px;background:#D6CDC1;position:relative;cursor:pointer;transition:background .3s;margin:0}
+.dobro input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .35s var(--ease)}
+.dobro input:checked{background:var(--bordo)}
+.dobro input:checked::after{transform:translateX(20px)}
+.dobro input:focus-visible{outline:2px solid var(--cobre);outline-offset:2px}
+.folhinha{position:relative;background:#fff;box-shadow:0 0 0 1px rgba(126,82,51,.14),0 34px 64px -30px rgba(34,17,13,.4)}
+.folhinha::before{content:"";position:absolute;left:28px;right:28px;top:-11px;height:24px;z-index:1;background:repeating-linear-gradient(90deg,transparent 0 26px,#8C6142 26px 30px,#C99A72 30px 32px,transparent 32px 52px)}
+.folhinha-topo{background:var(--mogno);color:#F1E7DD;padding:36px clamp(22px,3.5vw,40px) 28px}
+.folhinha-rot{font:600 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cobre-claro);margin:0 0 12px}
+.prazo-fim{font:400 clamp(1.7rem,3vw,2.6rem)/1.12 var(--serif-d);margin:0 0 14px;color:#FBF3EA}
+.prazo-fim::first-letter{text-transform:uppercase}
+.prazo-resumo{margin:0;color:#CDBBAA;line-height:1.65;max-width:62ch}
+.meses{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 34px;padding:clamp(24px,3vw,36px) clamp(22px,3.5vw,40px) 18px}
+.mes h5{font:italic 400 1.15rem/1 var(--serif);margin:0 0 14px;color:var(--tinta)}
+.mes h5::first-letter{text-transform:uppercase}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.dias .sem{font:600 11px/1 var(--sans);color:var(--tinta-2);text-align:center;padding-bottom:6px;letter-spacing:.06em}
+.d{position:relative;aspect-ratio:1;display:grid;place-items:center;font:500 13.5px/1 var(--sans);border-radius:3px;color:var(--tinta)}
+.d.vazio{visibility:hidden}
+.d.o{color:rgba(42,32,28,.32)}
+.d.x{color:rgba(42,32,28,.5);background:repeating-linear-gradient(135deg,rgba(107,20,25,.13) 0 2px,transparent 2px 6px)}
+.d.r{color:rgba(42,32,28,.5);background:repeating-linear-gradient(135deg,rgba(176,125,85,.32) 0 2px,transparent 2px 6px)}
+.d.f::after{content:"";position:absolute;bottom:3px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--bordo)}
+.d.ini{box-shadow:inset 0 0 0 2px var(--mogno);font-weight:700}
+.d.u{background:var(--cobre);color:#2A140E}
+.d.u i{position:absolute;top:2px;right:3px;font:600 8.5px/1 var(--sans);font-style:normal;opacity:.62}
+.d.u.fim{background:var(--bordo);color:#fff;box-shadow:0 0 0 4px rgba(107,20,25,.18)}
+.folhinha.is-in .d.u{animation:conta .5s var(--ease) both;animation-delay:calc(var(--k) * 55ms + .15s)}
+@keyframes conta{from{background:transparent;color:var(--tinta);transform:scale(.55)}}
+@media (hover:hover){
+  .d[data-m]:hover{z-index:3}
+  .d[data-m]:hover::before{content:attr(data-m);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--mogno);color:#F1E7DD;font:500 12px/1.3 var(--sans);padding:7px 10px;white-space:nowrap;border-radius:2px;pointer-events:none;box-shadow:0 8px 18px rgba(34,17,13,.25)}
+}
+.legenda-cal{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin:0;padding:6px clamp(22px,3.5vw,40px) 20px;font-size:.86rem;color:var(--tinta-2)}
+.legenda-cal li{display:flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:15px;height:15px;border-radius:3px}
+.sw.ini{box-shadow:inset 0 0 0 2px var(--mogno)}
+.sw.u{background:var(--cobre)}
+.sw.x{background:repeating-linear-gradient(135deg,rgba(107,20,25,.3) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1px rgba(107,20,25,.2)}
+.sw.r{background:repeating-linear-gradient(135deg,rgba(176,125,85,.6) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1px rgba(176,125,85,.3)}
+.sw.fim{background:var(--bordo)}
+.excluidos{margin:0;padding:18px clamp(22px,3.5vw,40px);border-top:1px solid var(--linha-clara);font-size:.94rem;color:var(--tinta-2);line-height:1.65}
+.excluidos b{color:var(--tinta);font-weight:600}
+.calc-pe{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:22px clamp(22px,3.5vw,40px);background:var(--marmore)}
+.calc-pe p{margin:0;font-size:.86rem;line-height:1.6;color:var(--tinta-2);max-width:56ch}
+.calc-pe .btn{flex:none}
+
+/* ---------- Sem juridiquês: glossário em verbetes ---------- */
+.glossario{overflow:hidden}
+.dic{display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.busca{position:relative;display:block;margin-bottom:14px}
+.busca input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(176,125,85,.55);color:#F4EADF;font:italic 400 1.2rem/1.2 var(--serif);padding:14px 0 14px 34px;border-radius:0}
+.busca input::placeholder{color:rgba(205,187,170,.6)}
+.busca input:focus{outline:0;border-bottom-color:var(--cobre-claro)}
+.busca svg{position:absolute;left:0;top:50%;width:20px;height:20px;transform:translateY(-50%);stroke:var(--cobre);fill:none;stroke-width:1.6}
+.termos{list-style:none;margin:0;padding:0 6px 0 0;max-height:560px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--cobre) transparent}
+.termo{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(176,125,85,.16);color:#CDBBAA;font:400 1.08rem/1.3 var(--serif);padding:13px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;transition:color .25s,padding .35s var(--ease)}
+.termo::after{content:"";flex:none;width:20px;height:1px;background:var(--cobre);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.termo:hover{color:#F4EADF;padding-left:8px}
+.termo[aria-current="true"]{color:var(--cobre-claro);padding-left:8px}
+.termo:hover::after,.termo[aria-current="true"]::after{transform:scaleX(1)}
+.termo:focus-visible{outline:2px solid var(--cobre);outline-offset:2px}
+.sem-termo{color:#CDBBAA;line-height:1.6;margin:10px 0 0}
+.sem-termo[hidden]{display:none}
+.sem-termo button{background:none;border:0;padding:0;color:var(--cobre-claro);font:inherit;text-decoration:underline;cursor:pointer}
+.verbete{position:relative;display:flex;flex-direction:column;background:#F7F1E8;color:var(--tinta);padding:clamp(36px,5vw,64px);min-height:560px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.verbete::before{content:"";position:absolute;inset:12px;border:1px solid rgba(176,125,85,.3);pointer-events:none}
+#verbete{flex:1;position:relative}
+.verbete-letra{position:absolute;right:-.04em;top:-.32em;font:400 clamp(14rem,24vw,23rem)/1 var(--serif-d);color:transparent;-webkit-text-stroke:1px rgba(176,125,85,.38);pointer-events:none;user-select:none}
+.verbete-in{position:relative}
+.verbete-anim{animation:folha-sobe .55s var(--ease) both}
+@keyframes folha-sobe{from{opacity:0;transform:translateY(14px)}}
+.silabas{font:500 .95rem/1 var(--sans);letter-spacing:.14em;color:var(--cobre-escuro);margin:0 0 14px}
+.verbete h3{font:400 clamp(2.4rem,5vw,4.4rem)/1.02 var(--serif-d);margin:0;letter-spacing:-.01em;max-width:14ch}
+.verbete h3 .pal{display:inline-block;white-space:nowrap}
+.verbete h3 .c{display:inline-block;opacity:0;transform:translateY(.25em);animation:letra .5s var(--ease) forwards;animation-delay:calc(var(--i) * 24ms)}
+@keyframes letra{to{opacity:1;transform:none}}
+.classe{font:italic 400 1.15rem/1.3 var(--serif);color:var(--bordo);margin:16px 0 28px;display:flex;align-items:center;gap:16px}
+.classe::after{content:"";flex:1;height:1px;background:var(--linha-clara)}
+.def{display:grid;grid-template-columns:auto 1fr;gap:14px;font-size:1.12rem;line-height:1.7;margin:0 0 28px;max-width:58ch}
+.def b{font:400 1.5rem/1.15 var(--serif-d);color:var(--cobre-escuro)}
+.pratica{border-left:2px solid var(--cobre);padding:4px 0 4px 22px;max-width:58ch}
+.pratica h4{margin:0 0 8px;font:600 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cobre-escuro)}
+.pratica p{margin:0;line-height:1.7;color:var(--tinta-2)}
+.verbete-pe{position:relative;display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;justify-content:space-between;margin-top:36px;padding-top:22px;border-top:1px solid var(--linha-clara)}
+.verbete-nav{display:flex;align-items:center;gap:12px;font:500 .92rem/1 var(--sans);color:var(--tinta-2)}
+.verbete-nav button{width:46px;height:46px;border:1px solid rgba(126,82,51,.4);background:transparent;border-radius:50%;display:grid;place-items:center;color:var(--tinta);cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.verbete-nav button:hover{background:var(--mogno);color:#F3E8DC;border-color:var(--mogno)}
+.verbete-nav button:focus-visible{outline:2px solid var(--cobre);outline-offset:2px}
+.verbete-nav svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 /* ---------- Revelação ao rolar (só onde há desenho de linhas) ---------- */
 [data-revela]{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 [data-revela].is-in{opacity:1;transform:none}
@@ -557,6 +707,69 @@ dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);
   .enviado-acoes{flex-direction:column;align-items:stretch}
   .enviado-acoes .btn{justify-content:center}
 
+  /* qual é a sua situação */
+  .aba,.folha-n,.folha-area,.folha h4,.folha-passo,.separar label,.progresso,.carimbo,
+  .calc-rot,.recurso span,.recurso small,.calc-data,.dobro,.folhinha-rot,.prazo-resumo,.mes h5,.dias .sem,.d,.legenda-cal,.excluidos,.calc-pe p,
+  .busca input,.termo,.sem-termo,.silabas,.classe,.def,.pratica h4,.pratica p,.verbete-nav{font-size:18px}
+  .pasta{grid-template-columns:1fr}
+  .abas{display:flex;overflow-x:auto;gap:8px;padding:0 var(--pad) 16px;margin:0 calc(var(--pad) * -1);scroll-snap-type:x mandatory;scrollbar-width:none}
+  .abas::-webkit-scrollbar{display:none}
+  .abas li{flex:0 0 auto;scroll-snap-align:center}
+  .aba{grid-template-columns:auto;justify-items:center;text-align:center;gap:6px;border-radius:4px;width:auto;max-width:74vw;padding:14px 18px;line-height:1.3}
+  .aba:hover,.aba[aria-selected="true"]{transform:none}
+  .aba[aria-selected="true"]{background:var(--bordo);color:#F6ECE2;box-shadow:none}
+  .aba[aria-selected="true"] b{color:var(--cobre-claro)}
+  .aba b{font-size:18px}
+  .folha{min-height:0;padding:50px 22px 34px;text-align:center}
+  .folha::before{display:none}
+  .clipe{right:28px}
+  .folha h3{margin-left:auto;margin-right:auto}
+  .folha-grade{grid-template-columns:1fr;gap:30px}
+  .separar label{justify-content:center}
+  .progresso{justify-content:center}
+  .carimbo{margin-left:0}
+  .folha-pe{flex-direction:column;align-items:stretch;justify-content:center}
+  .folha-pe .btn{justify-content:center}
+
+  /* calculadora */
+  .calc{grid-template-columns:1fr}
+  .calc-rot{justify-content:center;text-align:center}
+  .recurso span{flex-direction:column;justify-content:center;text-align:center;gap:4px}
+  .calc-data{text-align:center}
+  .dobro{flex-direction:column;align-items:center;text-align:center}
+  .folhinha::before{left:18px;right:18px}
+  .folhinha-topo{text-align:center;padding:36px 20px 26px}
+  .prazo-resumo{margin-left:auto;margin-right:auto}
+  .meses{grid-template-columns:1fr;padding:22px 12px 14px}
+  .mes h5{text-align:center}
+  .dias .sem{letter-spacing:0}
+  .d.u i{display:none}
+  .legenda-cal{justify-content:center;padding:6px 16px 18px}
+  .excluidos{text-align:center;padding:18px 20px}
+  .calc-pe{flex-direction:column;text-align:center;padding:22px 20px}
+  .calc-pe .btn{width:100%;justify-content:center}
+
+  /* glossário */
+  .dic{grid-template-columns:minmax(0,1fr)}
+  .dic>*{min-width:0}
+  .busca input{text-align:center;padding:14px 34px}
+  .termos{display:flex;gap:8px;max-height:none;overflow-x:auto;margin:0 calc(var(--pad) * -1);padding:4px var(--pad) 12px;scroll-snap-type:x proximity;scrollbar-width:none}
+  .termos::-webkit-scrollbar{display:none}
+  .termos li{flex:0 0 auto;scroll-snap-align:center}
+  .termo{border:1px solid rgba(176,125,85,.32);padding:12px 18px;white-space:nowrap}
+  .termo::after{display:none}
+  .termo:hover,.termo[aria-current="true"]{padding-left:18px}
+  .termo[aria-current="true"]{background:rgba(176,125,85,.18);border-color:var(--cobre)}
+  .sem-termo{text-align:center}
+  .verbete{min-height:0;padding:44px 24px 30px;text-align:center}
+  .verbete-letra{font-size:15rem;right:50%;transform:translateX(50%)}
+  .verbete h3{margin-left:auto;margin-right:auto}
+  .classe{justify-content:center}
+  .classe::after{display:none}
+  .def{grid-template-columns:1fr;justify-items:center;gap:4px;margin-left:auto;margin-right:auto}
+  .pratica{border-left:0;border-top:2px solid var(--cobre);padding:16px 0 0;margin:0 auto}
+  .verbete-pe{flex-direction:column;justify-content:center}
+
   .wa-fixo{height:58px}.wa-fixo .ic{width:58px;height:58px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -656,6 +869,24 @@ dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);
   </div>
 </section>
 
+<!-- QUAL É A SUA SITUAÇÃO -->
+<section class="secao comeco" id="situacao" aria-labelledby="t-sit">
+  <div class="wrap">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-sit">Cada caso começa de um jeito. Qual é o seu?</h2>
+      <p>Escolha a situação mais próxima da sua. Mostramos o primeiro passo, os documentos que ajudam na primeira conversa e quem da equipe costuma conduzir esse tipo de caso.</p>
+    </div>
+    <div class="pasta">
+      <ul class="abas" role="tablist" aria-label="Situações" id="abas"></ul>
+      <div class="folha" id="folha" role="tabpanel" tabindex="0">
+        <svg class="clipe" viewBox="-2 0 30 80" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 26V58a5 5 0 0 1-10 0V12a9 9 0 0 1 18 0V62a13 13 0 0 1-26 0V22"/></svg>
+        <div id="folha-conteudo"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- TRIBUNAIS -->
 <section class="secao escuro tribunais" id="tribunais" aria-labelledby="t-trib">
   <svg class="colunata" id="colunata" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
@@ -670,6 +901,53 @@ dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);
       <ol role="tablist" aria-label="Tribunais" id="nos"></ol>
     </div>
     <div class="painel" role="tabpanel" id="painel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- CALCULADORA DE PRAZO -->
+<section class="secao prazos" id="prazos" aria-labelledby="t-prazo">
+  <div class="wrap">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-prazo">Quanto tempo você tem para recorrer?</h2>
+      <p>No processo civil, os prazos correm em dias úteis e ficam suspensos no recesso forense. Escolha o recurso e a data da intimação para ver a contagem no calendário.</p>
+    </div>
+    <div class="calc">
+      <form class="calc-ctrl" id="calc" novalidate>
+        <fieldset>
+          <legend class="calc-rot"><b>1</b>Qual recurso?</legend>
+          <div class="recursos" id="recursos"></div>
+        </fieldset>
+        <div>
+          <label class="calc-rot" for="calc-data"><b>2</b>Data da publicação ou intimação</label>
+          <input class="calc-data" type="date" id="calc-data" min="2000-01-01" max="2099-12-31">
+        </div>
+        <div>
+          <p class="calc-rot"><b>3</b>Há prazo em dobro?</p>
+          <label class="dobro"><input type="checkbox" id="calc-dobro"><span>Sim, a parte é a Fazenda Pública, o Ministério Público ou a Defensoria</span></label>
+        </div>
+      </form>
+      <div class="folhinha" data-observa>
+        <div class="folhinha-topo">
+          <p class="folhinha-rot">Último dia do prazo</p>
+          <p class="prazo-fim" id="prazo-fim" aria-live="polite"></p>
+          <p class="prazo-resumo" id="prazo-resumo"></p>
+        </div>
+        <div class="meses" id="meses" aria-hidden="true"></div>
+        <ul class="legenda-cal" aria-hidden="true">
+          <li><i class="sw ini"></i>Intimação</li>
+          <li><i class="sw u"></i>Dia útil contado</li>
+          <li><i class="sw x"></i>Fim de semana ou feriado</li>
+          <li><i class="sw r"></i>Recesso forense</li>
+          <li><i class="sw fim"></i>Último dia</li>
+        </ul>
+        <p class="excluidos" id="excluidos"></p>
+        <div class="calc-pe">
+          <p>Estimativa com base no CPC, nos feriados nacionais e nos da Lei 5.010/66. Não considera feriados locais, suspensões extraordinárias nem a regra de publicação no Diário de Justiça eletrônico. Confirme sempre com um advogado.</p>
+          <button class="btn btn-cobre" id="calc-cta" data-abre-triagem><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Analisar meu prazo</button>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -740,6 +1018,35 @@ dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);
       <img src="assets/selos/analise-regional-2023.png" alt="Ranking Análise Advocacia Regional 2023" loading="lazy">
       <img src="assets/selos/latin-american-quality.png" alt="Latin American Quality Institute" loading="lazy">
       <img src="assets/selos/pratica-reconhecida-2022.png" alt="Prática Reconhecida 2022" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- SEM JURIDIQUÊS -->
+<section class="secao escuro glossario" id="glossario" aria-labelledby="t-glos">
+  <div class="wrap">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-glos">Sem juridiquês</h2>
+      <p>Os termos que mais aparecem nas conversas com clientes, explicados como num dicionário. Procure uma palavra ou navegue pela lista.</p>
+    </div>
+    <div class="dic">
+      <div>
+        <label class="busca"><span class="vh">Procurar um termo</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input type="search" id="gl-busca" placeholder="Procure um termo" autocomplete="off"></label>
+        <ul class="termos" id="termos" aria-label="Termos do glossário"></ul>
+        <p class="sem-termo" id="sem-termo" hidden>Nenhum termo encontrado. <button type="button" data-abre-triagem>Pergunte diretamente à equipe.</button></p>
+      </div>
+      <article class="verbete" aria-label="Verbete">
+        <div id="verbete" aria-live="polite"></div>
+        <div class="verbete-pe">
+          <div class="verbete-nav">
+            <button type="button" id="gl-ant" aria-label="Termo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <span id="gl-cont"></span>
+            <button type="button" id="gl-prox" aria-label="Próximo termo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <button class="btn-area" data-abre-triagem>Ficou alguma dúvida sobre o seu caso?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg></button>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -966,7 +1273,7 @@ const AREAS = [
 
 const TRIB = [
   {s:'STF',n:'Supremo Tribunal Federal',o:'Guarda da Constituição. Julga recursos extraordinários, ações de controle de constitucionalidade, reclamações e mandados de segurança contra atos de altas autoridades.',e:'É o campo de atuação predominante do escritório. Preparamos memoriais, despachamos com gabinetes, sustentamos oralmente e acompanhamos temas de repercussão geral que afetam nossos clientes.'},
-  {s:'STJ',n:'Superior Tribunal de Justiça',o:'Uniformiza a interpretação da lei federal. Julga recursos especiais, temas repetitivos e, agora, aplica o filtro de relevância para admitir recursos.',e:'Atuação constante em recursos especiais cíveis, empresariais e tributários. Recentemente, o STJ decidiu que honorários incidem sobre cobrança excedente em caso conduzido pelo escritório.'},
+  {s:'STJ',n:'Superior Tribunal de Justiça',o:'Uniformiza a interpretação da lei federal. Julga recursos especiais e temas repetitivos e, desde a EC 125/2022, prevê o filtro de relevância para admitir recursos.',e:'Atuação constante em recursos especiais cíveis, empresariais e tributários. Recentemente, o STJ decidiu que honorários incidem sobre cobrança excedente em caso conduzido pelo escritório.'},
   {s:'TSE',n:'Tribunal Superior Eleitoral e TREs',o:'Cúpula da Justiça Eleitoral. Decide sobre registro de candidaturas, prestação de contas, propaganda e cassação de mandatos.',e:'Assessoramos candidatos, partidos e coligações do registro à diplomação, com atuação no TSE e nos tribunais regionais.'},
   {s:'TCU',n:'Tribunal de Contas da União',o:'Fiscaliza a aplicação de recursos federais. Conduz auditorias, tomadas de contas especiais e julga a regularidade de contratos e licitações.',e:'Defendemos gestores e empresas contratadas pela administração federal, com acompanhamento das sessões e despachos com ministros e auditores.'},
   {s:'TCDF',n:'Tribunal de Contas do Distrito Federal',o:'Exerce o controle externo das contas do Distrito Federal, de seus órgãos e das empresas que com eles contratam.',e:'Atuação em defesas, recursos e representações no âmbito distrital, a partir do escritório no Lago Sul.'}
@@ -1128,6 +1435,286 @@ $('#posts').innerHTML = POSTS.map(p=>{
   </a>`;
 }).join('');
 
+/* ---------- Qual é a sua situação ---------- */
+const IC_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>';
+const dois = n => String(n).padStart(2,'0');
+const rostoHTML = k => `<span class="rosto">${foto(k)?`<img src="${foto(k)}" alt="" loading="lazy">`:`<span class="ini">${iniciais(ADV[k].n)}</span>`}${ADV[k].s}</span>`;
+const SITU = [
+  {t:'Recebi um auto de infração', a:4,
+   p:'Não deixe o prazo correr. Em autuações federais, a impugnação costuma ter de ser apresentada em 30 dias a partir da ciência. É nela que se discute o mérito, e uma defesa bem feita pode encerrar o caso ainda na esfera administrativa, no CARF ou nos conselhos estaduais.',
+   d:['Auto de infração e termo de ciência','Notificações e intimações recebidas','Documentos fiscais do período autuado','Defesas ou parcelamentos anteriores']},
+  {t:'Perdi o caso em segunda instância', a:0,
+   p:'O acórdão ainda pode ser levado ao STJ ou ao STF. Os embargos de declaração têm prazo de 5 dias úteis, e os recursos especial e extraordinário, de 15 dias úteis a partir da publicação. Uma leitura técnica do acórdão define qual caminho tem chance real.',
+   d:['Número do processo','Acórdão e data de publicação','Sentença e principais petições','Contrato ou documento central da disputa']},
+  {t:'Minha empresa vai comprar, vender ou se fundir', a:1,
+   p:'Antes de assinar uma carta de intenções, vale estruturar a operação: auditoria jurídica, avaliação de riscos, desenho societário e garantias. É nessa fase que se evitam as disputas de amanhã.',
+   d:['Contrato ou estatuto social','Organograma do grupo e quadro de sócios','Demonstrações financeiras recentes','Carta de intenções ou minuta, se houver']},
+  {t:'Sou gestor e fui citado pelo TCU', a:3,
+   p:'A citação abre prazo para apresentar defesa ou recolher o débito, em regra de 15 dias. A defesa precisa enfrentar o mérito e também individualizar a sua conduta, porque o tribunal pode responsabilizar cada gestor de forma diferente.',
+   d:['Ofício de citação ou de audiência','Número do processo no tribunal','Contratos, notas e pareceres do período','Atos de nomeação e de delegação de competência']},
+  {t:'Vou disputar uma eleição', a:5,
+   p:'A preparação começa muito antes do registro da candidatura: filiação dentro do prazo, desincompatibilização, regras de pré-campanha e uma prestação de contas organizada desde o primeiro gasto.',
+   d:['Comprovante de filiação partidária','Certidões e documentos pessoais','Prestação de contas de campanhas anteriores','Plano de comunicação da campanha']},
+  {t:'Houve um vazamento de dados', a:6,
+   p:'Incidentes que possam causar risco ou dano relevante aos titulares devem ser comunicados à ANPD, em regra em até 3 dias úteis. Antes disso, é preciso conter o incidente, preservar evidências e avaliar quem foi afetado.',
+   d:['Registro do que aconteceu e quando','Sistemas e dados afetados','Contratos com fornecedores de tecnologia','Política de privacidade vigente']},
+  {t:'Quero participar de uma licitação', a:2,
+   p:'Leia o edital com antecedência: exigências de habilitação, prazos para esclarecimentos e impugnação e a matriz de riscos do contrato. Uma impugnação bem fundamentada pode corrigir regras que afastariam a sua empresa.',
+   d:['Edital e anexos','Documentos de habilitação da empresa','Atestados de capacidade técnica','Calendário do certame']},
+  {t:'Um contrato foi descumprido', a:0,
+   p:'O primeiro movimento costuma ser documentar o descumprimento e notificar a outra parte. A partir daí, avaliamos se o melhor caminho é negociar, acionar a arbitragem, se o contrato prever, ou ir ao Judiciário.',
+   d:['Contrato e aditivos','Trocas de e-mails e mensagens','Comprovantes de pagamento ou de entrega','Notificações já enviadas']},
+  {t:'Fui chamado a depor em uma investigação', a:8,
+   p:'Não compareça sem orientação. Antes do depoimento, é preciso entender em que condição você foi chamado, como testemunha ou como investigado, e conhecer o que já consta da investigação.',
+   d:['Intimação ou ofício recebido','Cargo e período em que atuou na empresa','Documentos internos ligados ao tema','Contatos já feitos com a autoridade']}
+];
+const abasEl = $('#abas'), folhaEl = $('#folha'), folhaIn = $('#folha-conteudo');
+const marcados = SITU.map(x=>x.d.map(()=>false));
+let si = 0;
+abasEl.innerHTML = SITU.map((x,i)=>`<li role="presentation"><button class="aba" role="tab" type="button" id="aba-${i}" aria-controls="folha"><b>${dois(i+1)}</b><span>${x.t}</span></button></li>`).join('');
+const abas = $$('.aba',abasEl);
+const progresso = (anima)=>{
+  const tot = SITU[si].d.length, n = marcados[si].filter(Boolean).length;
+  $('#prog-txt',folhaIn).textContent = `${n} de ${tot} separados`;
+  $('.progresso i',folhaIn).style.setProperty('--p', n/tot);
+  const c = $('.carimbo',folhaIn), cheio = n===tot;
+  if (cheio && anima){ c.classList.remove('on'); void c.offsetWidth; }
+  c.classList.toggle('on', cheio);
+};
+const mostraSitu = (i)=>{
+  si = i;
+  abas.forEach((b,j)=>{ b.setAttribute('aria-selected', j===i); b.tabIndex = j===i ? 0 : -1; });
+  folhaEl.setAttribute('aria-labelledby', `aba-${i}`);
+  const x = SITU[i], a = AREAS[x.a];
+  folhaIn.innerHTML = `<div class="folha-in">
+    <p class="folha-n">Situação ${dois(i+1)} de ${dois(SITU.length)}</p>
+    <h3>${x.t}</h3>
+    <p class="folha-area">${a.n}</p>
+    <div class="folha-grade">
+      <div><h4>Primeiro passo</h4><p class="folha-passo">${x.p}</p></div>
+      <div><h4>O que separar para a primeira conversa</h4>
+        <ul class="separar">${x.d.map((d,j)=>`<li><label><input type="checkbox" data-j="${j}"${marcados[i][j]?' checked':''}><span>${d}</span></label></li>`).join('')}</ul>
+        <p class="progresso"><span id="prog-txt"></span><i></i></p>
+        <p class="carimbo" aria-hidden="true">Pronto para a<br>primeira conversa</p>
+      </div>
+    </div>
+    <div class="folha-pe">
+      <div><p class="quem">Quem costuma conduzir</p><div class="rostos">${a.q.slice(0,4).map(rostoHTML).join('')}</div></div>
+      <button class="btn btn-cobre" data-abre-triagem data-area="${a.n}">${IC_WA}Começar atendimento sobre isso</button>
+    </div></div>`;
+  progresso(false);
+};
+abasEl.addEventListener('click',e=>{ const b = e.target.closest('.aba'); if (b) mostraSitu(abas.indexOf(b)); });
+abasEl.addEventListener('keydown',e=>{
+  const k = e.key, n = abas.length;
+  let j = null;
+  if (k==='ArrowDown'||k==='ArrowRight') j = (si+1)%n;
+  else if (k==='ArrowUp'||k==='ArrowLeft') j = (si-1+n)%n;
+  else if (k==='Home') j = 0; else if (k==='End') j = n-1;
+  if (j===null) return;
+  e.preventDefault(); mostraSitu(j); abas[j].focus();
+  abas[j].scrollIntoView({block:'nearest',inline:'center',behavior:reduz?'auto':'smooth'});
+});
+folhaIn.addEventListener('change',e=>{
+  const c = e.target.closest('input[data-j]'); if (!c) return;
+  marcados[si][+c.dataset.j] = c.checked; progresso(true);
+});
+mostraSitu(0);
+
+/* ---------- Calculadora de prazo recursal ---------- */
+const RECURSOS = [
+  {n:'Embargos de declaração', d:5, f:''},
+  {n:'Agravo interno', d:15, f:'Processo no STF, STJ ou TSE'},
+  {n:'Recurso especial', d:15, f:'Processo em 1ª ou 2ª instância'},
+  {n:'Recurso extraordinário', d:15, f:'Processo em 1ª ou 2ª instância'},
+  {n:'Apelação', d:15, f:'Processo em 1ª ou 2ª instância'}
+];
+const DIA = 864e5;
+const pascoa = y=>{
+  const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),
+        h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),
+        mes=Math.floor((h+l-7*m+114)/31),dia=((h+l-7*m+114)%31)+1;
+  return Date.UTC(y,mes-1,dia);
+};
+const cacheFer = {};
+const feriados = y=>{
+  if (cacheFer[y]) return cacheFer[y];
+  const m = new Map(), fx = (mm,dd,n)=>m.set(Date.UTC(y,mm-1,dd),n), p = pascoa(y), rel = (o,n)=>m.set(p+o*DIA,n);
+  fx(1,1,'Confraternização Universal'); fx(4,21,'Tiradentes'); fx(5,1,'Dia do Trabalho');
+  fx(8,11,'Criação dos cursos jurídicos'); fx(9,7,'Independência do Brasil'); fx(10,12,'Nossa Senhora Aparecida');
+  fx(11,1,'Dia de Todos os Santos'); fx(11,2,'Finados'); fx(11,15,'Proclamação da República');
+  fx(11,20,'Dia da Consciência Negra'); fx(12,8,'Dia da Justiça'); fx(12,25,'Natal');
+  rel(-48,'Carnaval'); rel(-47,'Carnaval'); rel(-4,'Semana Santa'); rel(-3,'Semana Santa');
+  rel(-2,'Sexta-feira da Paixão'); rel(-1,'Semana Santa'); rel(0,'Páscoa'); rel(60,'Corpus Christi');
+  return cacheFer[y] = m;
+};
+const motivo = t=>{
+  const d = new Date(t), mo = d.getUTCMonth(), da = d.getUTCDate(), w = d.getUTCDay();
+  if ((mo===11 && da>=20) || (mo===0 && da<=20)) return {r:1, m:'Recesso forense (CPC, art. 220)'};
+  const f = feriados(d.getUTCFullYear()).get(t);
+  if (f) return {f:1, m:f};
+  if (w===0 || w===6) return {m: w===0 ? 'Domingo' : 'Sábado'};
+  return null;
+};
+const fmt = (t,o)=>new Date(t).toLocaleDateString('pt-BR',Object.assign({timeZone:'UTC'},o));
+const fmtCurto = t=>fmt(t,{day:'numeric',month:'long'});
+const lista = a=>a.length<2 ? (a[0]||'') : a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+const recEl = $('#recursos'), dataEl = $('#calc-data'), dobroEl = $('#calc-dobro'), ctaPrazo = $('#calc-cta');
+const hoje = new Date();
+dataEl.value = `${hoje.getFullYear()}-${dois(hoje.getMonth()+1)}-${dois(hoje.getDate())}`;
+const desenhaRecursos = ()=>{
+  const x2 = dobroEl.checked ? 2 : 1, atual = $('input[name="recurso"]:checked',recEl);
+  const sel = atual ? +atual.value : 2;
+  recEl.innerHTML = RECURSOS.map((r,i)=>`<label class="recurso"><input type="radio" name="recurso" value="${i}"${i===sel?' checked':''}><span>${r.n}<small>${r.d*x2} dias úteis</small></span></label>`).join('');
+};
+const calcula = ()=>{
+  const v = dataEl.value.split('-').map(Number);
+  if (v.length!==3 || !v[0] || v[0]<2000 || v[0]>2099) return;
+  const ini = Date.UTC(v[0],v[1]-1,v[2]);
+  const r = RECURSOS[+$('input[name="recurso"]:checked',recEl).value];
+  const n = r.d * (dobroEl.checked ? 2 : 1);
+  const cont = []; let t = ini;
+  while (cont.length < n){ t += DIA; if (!motivo(t)) cont.push(t); }
+  const fim = cont[cont.length-1], idx = new Map(cont.map((c,k)=>[c,k+1]));
+  let fds = 0, rec = 0; const fer = [];
+  for (let u = ini + DIA; u < fim; u += DIA){
+    const m = motivo(u); if (!m) continue;
+    if (m.r) rec++; else if (m.f) fer.push(`${fmtCurto(u)} (${m.m})`); else fds++;
+  }
+  /* calendário: do mês da intimação ao mês do último dia */
+  const d0 = new Date(ini), d1 = new Date(fim);
+  let y = d0.getUTCFullYear(), mo = d0.getUTCMonth(), html = '';
+  const ultimo = d1.getUTCFullYear()*12 + d1.getUTCMonth();
+  while (y*12 + mo <= ultimo){
+    const prim = Date.UTC(y,mo,1), nd = new Date(Date.UTC(y,mo+1,0)).getUTCDate(), off = new Date(prim).getUTCDay();
+    let cel = ['D','S','T','Q','Q','S','S'].map(x=>`<span class="sem">${x}</span>`).join('') + '<span class="d vazio"></span>'.repeat(off);
+    for (let dd = 1; dd <= nd; dd++){
+      const u = Date.UTC(y,mo,dd), k = idx.get(u), m = motivo(u);
+      let cls = 'd', tip = '', extra = '', st = '';
+      if (u===ini){ cls += ' ini'; tip = 'Data da intimação'; }
+      else if (k){ cls += ' u' + (u===fim ? ' fim' : ''); tip = u===fim ? 'Último dia do prazo' : `${k}º dia útil`; extra = `<i>${k}</i>`; st = ` style="--k:${k}"`; }
+      else if (u>ini && u<fim && m){ cls += m.r ? ' r' : ' x'; if (m.f) cls += ' f'; tip = m.m; }
+      else cls += ' o';
+      cel += `<span class="${cls}"${st}${tip?` data-m="${esc(tip)}"`:''}>${dd}${extra}</span>`;
+    }
+    html += `<div class="mes"><h5>${fmt(prim,{month:'long',year:'numeric'})}</h5><div class="dias">${cel}</div></div>`;
+    if (++mo > 11){ mo = 0; y++; }
+  }
+  $('#meses').innerHTML = html;
+  $('#prazo-fim').textContent = fmt(fim,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  const fora = [];
+  if (fds) fora.push(`${fds} ${fds>1?'dias':'dia'} de fim de semana`);
+  if (fer.length) fora.push(`${fer.length} ${fer.length>1?'feriados':'feriado'}`);
+  if (rec) fora.push(`${rec} dias de recesso forense`);
+  $('#prazo-resumo').textContent = `${r.n}: ${n} dias úteis, contados a partir de ${fmtCurto(cont[0])}.` + (fora.length ? ` Ficaram de fora ${lista(fora)}.` : '');
+  let ex = fer.length ? `<b>Feriados no período:</b> ${fer.join('; ')}.` : 'Nenhum feriado nacional no período.';
+  if (rec) ex += ' <b>Recesso forense:</b> prazos suspensos de 20 de dezembro a 20 de janeiro (CPC, art. 220).';
+  $('#excluidos').innerHTML = ex;
+  if (r.f) ctaPrazo.dataset.fase = r.f; else delete ctaPrazo.dataset.fase;
+};
+desenhaRecursos(); calcula();
+$('#calc').addEventListener('submit',e=>e.preventDefault());
+recEl.addEventListener('change',calcula);
+dataEl.addEventListener('change',calcula);
+dataEl.addEventListener('input',calcula);
+dobroEl.addEventListener('change',()=>{ desenhaRecursos(); calcula(); });
+
+/* ---------- Sem juridiquês ---------- */
+const GLOS = [
+  {t:'Acórdão', s:'a·cór·dão', c:'substantivo masculino',
+   d:'Decisão tomada por um grupo de julgadores de um tribunal, e não por um juiz sozinho. É o nome das decisões de segunda instância e dos tribunais superiores.',
+   p:'Quando você ganha ou perde uma apelação, o resultado vem em um acórdão. É contra ele que se avalia o recurso especial ou o extraordinário.'},
+  {t:'Embargos de declaração', s:'em·bar·gos de de·cla·ra·ção', c:'locução substantiva masculina plural',
+   d:'Recurso dirigido ao próprio juiz ou tribunal que decidiu, para corrigir omissão, contradição, obscuridade ou erro material na decisão.',
+   p:'O prazo é curto, de 5 dias úteis. São usados com frequência para preparar o caminho aos tribunais superiores, obrigando o tribunal a se pronunciar sobre um ponto.'},
+  {t:'Filtro de relevância', s:'fil·tro de re·le·vân·ci·a', c:'locução substantiva masculina',
+   d:'Exigência criada pela Emenda Constitucional 125/2022 para que o recurso especial demonstre a relevância da questão de lei federal discutida, além do interesse das partes.',
+   p:'A Constituição já presume a relevância em algumas causas, como as de valor acima de 500 salários mínimos. Nas demais, demonstrá-la se torna parte central do recurso ao STJ.'},
+  {t:'Memoriais', s:'me·mo·ri·ais', c:'substantivo masculino plural',
+   d:'Texto curto entregue aos julgadores antes do julgamento, com o resumo do caso e os argumentos decisivos.',
+   p:'Um gabinete de tribunal superior recebe milhares de processos. Memoriais bem escritos, entregues pessoalmente, ajudam o caso a ser lido com atenção.'},
+  {t:'Precatório', s:'pre·ca·tó·ri·o', c:'substantivo masculino',
+   d:'Requisição de pagamento de uma dívida do poder público reconhecida em decisão judicial definitiva. O valor entra na fila do orçamento do ente devedor.',
+   p:'Quem tem um precatório pode aguardar o pagamento ou ceder o crédito a terceiros, o que em vários estados exige escritura pública.'},
+  {t:'Prescrição', s:'pres·cri·ção', c:'substantivo feminino',
+   d:'Perda do direito de exigir algo na Justiça porque o prazo previsto em lei passou sem que a pessoa agisse.',
+   p:'A cobrança de uma dívida líquida prevista em contrato escrito, em regra, prescreve em 5 anos. Depois disso, o devedor pode barrar a ação.'},
+  {t:'Recuperação judicial', s:'re·cu·pe·ra·ção ju·di·ci·al', c:'locução substantiva feminina',
+   d:'Procedimento em que uma empresa em crise renegocia suas dívidas com os credores, sob supervisão da Justiça, para continuar funcionando.',
+   p:'Com o pedido deferido, as execuções contra a empresa ficam suspensas por 180 dias, período em que se negocia o plano de recuperação.'},
+  {t:'Recurso repetitivo', s:'re·cur·so re·pe·ti·ti·vo', c:'locução substantiva masculina',
+   d:'Recurso escolhido como representativo de muitos casos iguais. O tribunal superior fixa uma tese que passa a valer para todos eles.',
+   p:'Se o seu processo trata do mesmo tema, ele pode ficar suspenso até o julgamento e, depois, seguirá a tese fixada.'},
+  {t:'Repercussão geral', s:'re·per·cus·são ge·ral', c:'locução substantiva feminina',
+   d:'Requisito para o STF julgar um recurso extraordinário: a questão constitucional precisa ter importância que vá além do interesse das partes.',
+   p:'Quando o STF julga um tema de repercussão geral, a decisão orienta todos os processos sobre o mesmo assunto no país.'},
+  {t:'Sustentação oral', s:'sus·ten·ta·ção o·ral', c:'locução substantiva feminina',
+   d:'Momento em que o advogado fala diretamente aos julgadores, na sessão de julgamento, antes dos votos.',
+   p:'No STF e no STJ, a sustentação dura em regra até 15 minutos. Por isso cada frase é preparada com antecedência.'},
+  {t:'Tomada de contas especial', s:'to·ma·da de con·tas es·pe·ci·al', c:'locução substantiva feminina',
+   d:'Processo para apurar dano aos cofres públicos, identificar os responsáveis e quantificar o valor a ressarcir. É julgado pelo tribunal de contas.',
+   p:'O gestor ou a empresa citados podem apresentar defesa e recorrer. A responsabilidade de cada um precisa ser demonstrada individualmente.'},
+  {t:'Trânsito em julgado', s:'trân·si·to em jul·ga·do', c:'locução substantiva masculina',
+   d:'Momento em que não cabe mais recurso contra uma decisão, que se torna definitiva.',
+   p:'A partir dele começa o cumprimento definitivo da decisão. Só em situações excepcionais é possível desfazê-la, por ação rescisória, no prazo de dois anos.'},
+  {t:'Tutela de urgência', s:'tu·te·la de ur·gên·ci·a', c:'locução substantiva feminina',
+   d:'Decisão provisória concedida antes do fim do processo, quando o direito é provável e a espera pode causar dano.',
+   p:'Serve, por exemplo, para suspender uma cobrança, manter um contrato em vigor ou impedir uma medida até que o caso seja julgado.'}
+];
+const termosEl = $('#termos'), verbEl = $('#verbete'), buscaEl = $('#gl-busca');
+const norm = x => x.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let gi = 0;
+termosEl.innerHTML = GLOS.map((g,i)=>`<li><button class="termo" type="button" data-i="${i}">${g.t}</button></li>`).join('');
+const termosBt = $$('.termo',termosEl);
+const mostraTermo = (i)=>{
+  gi = i; const g = GLOS[i]; let ci = 0;
+  termosBt.forEach(b=>b.setAttribute('aria-current', +b.dataset.i===i));
+  const titulo = g.t.split(' ').map(w=>`<span class="pal">${[...w].map(ch=>`<span class="c" style="--i:${ci++}">${esc(ch)}</span>`).join('')}</span>`).join(' ');
+  verbEl.innerHTML = `<span class="verbete-letra" aria-hidden="true">${g.t[0]}</span>
+    <div class="verbete-in verbete-anim">
+      <p class="silabas" aria-hidden="true">${g.s}</p>
+      <h3><span class="vh">${g.t}</span><span aria-hidden="true">${titulo}</span></h3>
+      <p class="classe">${g.c}</p>
+      <p class="def"><b>1.</b><span>${g.d}</span></p>
+      <div class="pratica"><h4>Na prática</h4><p>${g.p}</p></div>
+    </div>`;
+  $('#gl-cont').textContent = `${dois(i+1)} / ${dois(GLOS.length)}`;
+};
+termosEl.addEventListener('click',e=>{ const b = e.target.closest('.termo'); if (b) mostraTermo(+b.dataset.i); });
+termosEl.addEventListener('keydown',e=>{
+  if (!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key)) return;
+  const vis = termosBt.filter(b=>!b.parentElement.hidden), j = vis.indexOf(document.activeElement);
+  if (j<0) return;
+  e.preventDefault();
+  const prox = vis[(j + (e.key==='ArrowDown'||e.key==='ArrowRight' ? 1 : -1) + vis.length) % vis.length];
+  prox.focus(); mostraTermo(+prox.dataset.i);
+});
+const passo = d=>{
+  const vis = termosBt.filter(b=>!b.parentElement.hidden).map(b=>+b.dataset.i);
+  const base = vis.length ? vis : GLOS.map((g,i)=>i);
+  const j = base.indexOf(gi);
+  const novo = base[((j<0 ? 0 : j + d) + base.length) % base.length];
+  mostraTermo(novo);
+  termosBt[novo].scrollIntoView({block:'nearest',inline:'center',behavior:reduz?'auto':'smooth'});
+};
+$('#gl-ant').addEventListener('click',()=>passo(-1));
+$('#gl-prox').addEventListener('click',()=>passo(1));
+buscaEl.addEventListener('input',()=>{
+  const q = norm(buscaEl.value.trim());
+  const achados = [];
+  termosBt.forEach(b=>{
+    const g = GLOS[+b.dataset.i], ok = !q || norm(g.t + ' ' + g.d).includes(q);
+    b.parentElement.hidden = !ok; if (ok) achados.push(+b.dataset.i);
+  });
+  $('#sem-termo').hidden = achados.length > 0;
+  if (achados.length && !achados.includes(gi)) mostraTermo(achados[0]);
+});
+buscaEl.addEventListener('keydown',e=>{
+  if (e.key!=='Enter') return;
+  e.preventDefault();
+  const b = termosBt.find(x=>!x.parentElement.hidden); if (b){ mostraTermo(+b.dataset.i); b.focus(); }
+});
+mostraTermo(0);
 observar();
 $('#ano').textContent = new Date().getFullYear();
 
