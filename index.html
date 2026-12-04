@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduardo Ferrão Advogados Associados | Brasília</title>
+<meta name="description" content="Escritório boutique em Brasília com atuação predominante no STF e no STJ. Contencioso, empresarial, tributário, administrativo, regulatório, eleitoral e tribunais de contas.">
+<meta name="theme-color" content="#22110D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2322110D'/%3E%3Cpath d='M8 20h48M8 32h48M8 44h48' stroke='%23B07D55' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mogno:#22110D;
+  --mogno-2:#2F1914;
+  --cobre:#B07D55;
+  --cobre-claro:#D2A47C;
+  --cobre-escuro:#7E5233;
+  --bordo:#6B1419;
+  --couro:#1B342A;
+  --couro-2:#24443A;
+  --marmore:#ECE9E4;
+  --papel:#F7F5F1;
+  --tinta:#2A201C;
+  --tinta-2:#5C514B;
+  --linha-clara:rgba(126,82,51,.28);
+  --serif-d:"Libre Caslon Display", "Times New Roman", serif;
+  --serif:"Libre Caslon Text", Georgia, serif;
+  --sans:"Hanken Grotesk", system-ui, sans-serif;
+  --larg:1240px;
+  --pad:clamp(20px,4vw,48px);
+  --ease:cubic-bezier(.22,.7,.12,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--cobre);outline-offset:3px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:var(--larg);margin:0 auto;padding:0 var(--pad)}
+.pular{position:fixed;left:16px;top:-60px;z-index:200;background:var(--cobre);color:var(--mogno);padding:10px 16px;text-decoration:none;font-weight:600}
+.pular:focus{top:12px}
+
+/* ---------- Marca (recriação vetorial do logotipo) ---------- */
+.marca{display:inline-grid;gap:4px;text-decoration:none;color:var(--cobre);width:max-content}
+.marca .l{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:9px;font:700 13px/1 var(--serif);letter-spacing:.06em;white-space:nowrap}
+.marca .l::before,.marca .l::after{content:"";height:2px;background:currentColor;min-width:14px}
+.marca .l2{font-size:9.6px;letter-spacing:.09em}
+.marca .m{height:2px;background:currentColor}
+
+/* ---------- Botões ---------- */
+.btn{display:inline-flex;align-items:center;gap:12px;border:0;text-decoration:none;font:600 15px/1 var(--sans);padding:17px 26px;border-radius:2px;transition:background .3s,color .3s,transform .3s var(--ease)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-cobre{background:var(--cobre);color:var(--mogno)}
+.btn-cobre:hover{background:var(--cobre-claro)}
+.btn-linha{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn-linha:hover{background:rgba(176,125,85,.14)}
+.btn:active{transform:translateY(1px)}
+
+/* ---------- Cabeçalho ---------- */
+.topo{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:22px 0}
+.topo.solido{background:rgba(34,17,13,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;box-shadow:0 1px 0 rgba(176,125,85,.25)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{color:#E9DDD2;text-decoration:none;font-size:14.5px;letter-spacing:.01em;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cobre);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.nav .btn{padding:12px 18px;font-size:14px}
+.nav .btn::after{display:none}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;position:relative}
+.menu-btn span{position:absolute;left:10px;right:10px;height:2px;background:var(--cobre);transition:transform .3s,opacity .3s}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:21px}.menu-btn span:nth-child(3){top:28px}
+.menu-aberto .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-aberto .menu-btn span:nth-child(2){opacity:0}
+.menu-aberto .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero: as três linhas do logotipo se abrem sobre a biblioteca ---------- */
+.hero{position:relative;min-height:100svh;background:var(--mogno);color:#F1E7DD;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.hero-foto{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-foto img{position:absolute;inset:-6% -3%;width:106%;height:112%;max-width:none;object-fit:cover;object-position:62% 40%;transform:scale(1.16);will-change:transform}
+.hero-foto::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(28,13,10,.96) 0%,rgba(28,13,10,.88) 34%,rgba(28,13,10,.55) 62%,rgba(28,13,10,.38) 100%),
+  linear-gradient(0deg,rgba(28,13,10,.95) 0%,rgba(28,13,10,0) 38%)}
+.persianas{position:absolute;inset:0;z-index:-1;display:grid;grid-template-rows:repeat(3,1fr);pointer-events:none}
+.persianas i{background:linear-gradient(90deg,#2B1610,#3A1E15 50%,#2B1610);border-bottom:2px solid var(--cobre);transform-origin:left}
+.persianas i:last-child{border-bottom:0}
+.hero-in{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:clamp(110px,16vh,170px);padding-bottom:clamp(24px,3.5vh,40px);width:100%}
+.hero-marca{display:grid;gap:7px;width:clamp(90px,9vw,130px);margin-bottom:clamp(22px,3.5vh,34px)}
+.hero-marca i{height:3px;background:linear-gradient(90deg,var(--cobre-claro),var(--cobre));transform:scaleX(0);transform-origin:left}
+.hero-marca i:nth-child(1),.hero-marca i:nth-child(3){width:64%}
+.hero h1{margin:0;font-weight:400}
+.hero-t1{display:block;font:400 clamp(2.8rem,min(6.3vw,12vh),7rem)/.98 var(--serif-d);letter-spacing:-.022em;color:#F7EEE4}
+.hero-t2{display:block;font:italic 400 clamp(1.6rem,min(3.2vw,6vh),3.3rem)/1.1 var(--serif);color:var(--cobre-claro);margin-top:clamp(10px,1.4vh,18px)}
+.hero .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(8px)}
+.hero-meio{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,80px);align-items:end;margin-top:clamp(20px,3.5vh,40px)}
+.hero-lead{font-size:clamp(1.05rem,1.25vw,1.2rem);line-height:1.7;color:#DDCFC2;max-width:52ch;margin:0 0 26px}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:14px}
+.hero-acoes .btn-linha{color:#EBDCCD}
+.hero-legenda{margin:0;font:italic 14px/1.4 var(--serif);color:rgba(240,228,215,.72);writing-mode:vertical-rl;rotate:180deg;padding-left:8px;border-left:1px solid rgba(176,125,85,.5)}
+.hero-dados{display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(26px,4vh,50px) 0 0;border-top:1px solid rgba(176,125,85,.42)}
+.hero-dados div{padding:20px 26px 0 0}
+.hero-dados div+div{padding-left:26px;border-left:1px solid rgba(176,125,85,.25)}
+.hero-dados dt{font:400 clamp(1.3rem,1.9vw,1.75rem)/1.15 var(--serif-d);color:#F4EADF;margin-bottom:6px}
+.hero-dados dd{margin:0;font-size:.95rem;line-height:1.5;color:#BFA998}
+.hero-fade{opacity:0;transform:translateY(16px)}
+.faixa{background:#1A0C09;overflow:hidden;border-top:1px solid rgba(176,125,85,.25);border-bottom:1px solid rgba(176,125,85,.25);padding:20px 0}
+.faixa-trilho{display:flex;width:max-content;animation:faixa 60s linear infinite}
+.faixa:hover .faixa-trilho{animation-play-state:paused}
+.faixa span{font:400 clamp(1.3rem,2vw,1.8rem)/1 var(--serif-d);white-space:nowrap;padding:0 26px;color:#D9B593}
+.faixa span:nth-of-type(even){color:transparent;-webkit-text-stroke:1px rgba(210,164,124,.75)}
+.faixa b{align-self:center;width:7px;height:7px;background:var(--cobre);transform:rotate(45deg);flex:none}
+@keyframes faixa{to{transform:translateX(-50%)}}
+
+/* sequência de abertura */
+.aberto .persianas i{animation:persiana 1.1s cubic-bezier(.75,0,.2,1) forwards}
+.aberto .persianas i:nth-child(1){animation-delay:.15s}
+.aberto .persianas i:nth-child(2){animation-delay:.32s}
+.aberto .persianas i:nth-child(3){animation-delay:.49s}
+.aberto .hero-foto img{animation:foto 3.2s var(--ease) .2s forwards}
+.aberto .hero-marca i{animation:regua .9s var(--ease) forwards}
+.aberto .hero-marca i:nth-child(1){animation-delay:.9s}.aberto .hero-marca i:nth-child(2){animation-delay:1s}.aberto .hero-marca i:nth-child(3){animation-delay:1.1s}
+.aberto .hero .w{animation:palavra .95s var(--ease) forwards;animation-delay:calc(1s + var(--i) * .08s)}
+.aberto .hero-fade{animation:sobe 1s var(--ease) forwards;animation-delay:var(--d,1.8s)}
+@keyframes persiana{to{transform:scaleX(0)}}
+@keyframes regua{to{transform:scaleX(1)}}
+@keyframes palavra{to{opacity:1;transform:none;filter:none}}
+@keyframes foto{to{transform:scale(1)}}
+@keyframes sobe{to{opacity:1;transform:none}}
+
+/* ---------- Títulos de seção ---------- */
+.titulo{margin:0 0 clamp(28px,4vw,48px)}
+.titulo .duplo{display:grid;gap:5px;width:84px;margin-bottom:22px}
+.titulo .duplo i{display:block;height:2px;background:var(--cobre);transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease)}
+.titulo .duplo i:last-child{width:62%;transition-delay:.15s}
+.is-in .duplo i,.titulo.is-in .duplo i{transform:scaleX(1)}
+.titulo h2{font:400 clamp(2rem,4.2vw,3.5rem)/1.08 var(--serif-d);letter-spacing:-.01em;margin:0;max-width:20ch;text-wrap:balance}
+.titulo p{margin:18px 0 0;max-width:60ch;color:var(--tinta-2);font-size:1.06rem}
+.escuro .titulo p{color:#CDBBAA}
+.secao{padding:clamp(80px,11vw,150px) 0;position:relative}
+
+/* ---------- A casa ---------- */
+.casa{background-color:var(--marmore);overflow:hidden}
+.casa::before{content:"";position:absolute;inset:0;opacity:.32;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .016' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .40 0 0 0 0 .36 0 0 0 -3.2 1.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");background-size:100% 100%}
+.casa .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,7vw,110px);align-items:center}
+.casa-texto p{max-width:52ch;margin:0 0 1.1em;color:#3D332E;font-size:1.06rem;line-height:1.8}
+.casa-texto p:first-of-type::first-letter{font:400 4.2em/.8 var(--serif-d);float:left;margin:.08em .1em 0 0;color:var(--bordo)}
+.ficha{margin:34px 0 0;padding:0;border-top:1px solid var(--linha-clara)}
+.ficha div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--linha-clara)}
+.ficha dt{font:italic 400 .98rem/1.5 var(--serif);color:var(--cobre-escuro)}
+.ficha dd{margin:0;font-size:.98rem;line-height:1.55}
+.colagem{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(12,clamp(34px,4.4vw,56px))}
+.colagem figure{margin:0;position:relative}
+.colagem img{width:100%;height:100%;object-fit:cover}
+.colagem .f1{grid-column:1/9;grid-row:1/9}
+.colagem .f2{grid-column:7/13;grid-row:6/13;z-index:2;box-shadow:0 30px 60px -30px rgba(34,17,13,.6)}
+.colagem .f3{grid-column:2/6;grid-row:9/13;z-index:1}
+.colagem figure::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--cobre);z-index:-1;clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease)}
+.colagem.is-in figure::before{clip-path:inset(0)}
+.colagem .f2::before{inset:12px -12px -12px 12px;transition-delay:.25s}
+.colagem .f3::before{display:none}
+.colagem figcaption{position:absolute;left:0;bottom:-28px;font:italic 13px/1.3 var(--serif);color:var(--tinta-2)}
+.colagem .f2 figcaption{left:auto;right:0}
+.colagem .f1 figcaption{display:none}
+.arco{position:absolute;pointer-events:none;overflow:visible}
+.arco path{fill:none;stroke:var(--cobre);stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s var(--ease)}
+.is-in .arco path,.arco.is-in path{stroke-dashoffset:0}
+.colagem .arco{width:58%;right:-6%;top:-8%}
+
+/* ---------- Atuação ---------- */
+.atuacao{background:var(--papel)}
+.atuacao .topo-sec{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.areas{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
+.area{border-bottom:1px solid var(--linha-clara);position:relative}
+.area::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--cobre);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.area:hover::before,.area.aberta::before{transform:scaleX(1)}
+.area-cab{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 44px;gap:28px;align-items:center;padding:26px 0;cursor:pointer}
+.area-cab:focus-visible{outline:2px solid var(--cobre);outline-offset:4px}
+.area-nome{font:400 clamp(1.4rem,2.5vw,2.15rem)/1.15 var(--serif-d);transition:color .3s,transform .5s var(--ease)}
+.area-cab:hover .area-nome,.aberta .area-nome{color:var(--bordo);transform:translateX(10px)}
+.area-resumo{color:var(--tinta-2);font-size:.98rem;line-height:1.5}
+.area-sinal{width:44px;height:44px;border:1px solid var(--linha-clara);border-radius:50%;position:relative;transition:background .3s,border-color .3s,transform .5s var(--ease)}
+.area-sinal::before,.area-sinal::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:var(--cobre-escuro);transform:translate(-50%,-50%)}
+.area-sinal::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s var(--ease)}
+.aberta .area-sinal{background:var(--mogno);border-color:var(--mogno);transform:rotate(180deg)}
+.aberta .area-sinal::before,.aberta .area-sinal::after{background:var(--cobre-claro)}
+.aberta .area-sinal::after{transform:translate(-50%,-50%) rotate(0)}
+.area-corpo{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.aberta .area-corpo{grid-template-rows:1fr}
+.area-corpo>div{overflow:hidden}
+.area-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 44px;gap:28px;padding:0 0 34px}
+.area-in p{margin:0 0 14px;max-width:58ch;line-height:1.75}
+.area-in ul{margin:0;padding:0;list-style:none;columns:2;column-gap:24px}
+.area-in li{font-size:.95rem;padding:3px 0 3px 18px;position:relative;break-inside:avoid}
+.area-in li::before{content:"";position:absolute;left:0;top:.85em;width:9px;height:1px;background:var(--cobre)}
+.quem{font:italic 400 .95rem/1.4 var(--serif);color:var(--cobre-escuro);margin:0 0 12px}
+.rostos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.rosto{display:flex;align-items:center;gap:9px;font-size:.88rem;background:var(--marmore);padding:4px 12px 4px 4px;border-radius:40px}
+.rosto img,.rosto .ini{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 18%}
+.rosto .ini{display:grid;place-items:center;background:var(--bordo);color:#F1E5D8;font:400 12px/1 var(--serif)}
+.btn-area{background:none;border:0;padding:0;font-weight:600;color:var(--bordo);display:inline-flex;align-items:center;gap:10px;font-size:.95rem;border-bottom:1px solid currentColor;padding-bottom:3px}
+.btn-area svg{width:17px;height:17px}
+
+/* ---------- Tribunais ---------- */
+.escuro{background:var(--mogno);color:#F1E7DD}
+.tribunais{overflow:hidden}
+.colunata{position:absolute;left:0;right:0;bottom:0;height:min(24vw,220px);opacity:.12;pointer-events:none}
+.colunata path{fill:none;stroke:var(--cobre);stroke-width:1.3}
+.eixo{position:relative;margin:clamp(20px,4vw,50px) 0 clamp(40px,5vw,64px)}
+.eixo-linha{position:absolute;left:0;right:0;top:27px;height:1px;background:rgba(176,125,85,.35)}
+.eixo-linha::after{content:"";position:absolute;inset:0;background:var(--cobre);transform:scaleX(var(--p,0));transform-origin:left;transition:transform .9s var(--ease)}
+.eixo ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.no{all:unset;cursor:pointer;display:grid;justify-items:start;gap:14px;padding-right:12px}
+.no:focus-visible{outline:2px solid var(--cobre);outline-offset:6px}
+.no .ponto{width:55px;height:55px;border-radius:50%;background:var(--mogno);border:1px solid rgba(176,125,85,.5);display:grid;place-items:center;transition:background .4s,border-color .4s,transform .5s var(--ease);position:relative}
+.no .ponto::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--cobre);transition:transform .4s var(--ease)}
+.no .sigla{font:400 clamp(1.3rem,2.2vw,1.9rem)/1 var(--serif-d);color:#BFA996;transition:color .3s}
+.no .nome{font-size:.86rem;line-height:1.35;color:#9C8778;max-width:18ch}
+.no:hover .sigla{color:#F1E5D8}
+.no[aria-selected="true"] .ponto{background:var(--cobre);border-color:var(--cobre);transform:scale(1.08)}
+.no[aria-selected="true"] .ponto::after{background:var(--mogno);transform:scale(1.2)}
+.no[aria-selected="true"] .sigla{color:#F6EBDF}
+.no .tempo{display:block;height:1px;width:72%;background:rgba(176,125,85,.25);overflow:hidden}
+.no .tempo i{display:block;height:100%;width:100%;background:var(--cobre-claro);transform:scaleX(0);transform-origin:left}
+.no[aria-selected="true"] .tempo i{animation:tempo var(--dur,7s) linear forwards}
+.pausado .no .tempo i{animation-play-state:paused}
+@keyframes tempo{to{transform:scaleX(1)}}
+.painel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);border-top:1px solid rgba(176,125,85,.35);padding-top:clamp(30px,4vw,48px);min-height:300px}
+.painel .painel-sigla{font:400 clamp(5rem,14vw,12rem)/.85 var(--serif-d);color:transparent;-webkit-text-stroke:1px var(--cobre);letter-spacing:-.02em;margin:0}
+.painel .painel-nome{font:italic 400 1.2rem/1.4 var(--serif);color:var(--cobre-claro);margin:14px 0 0}
+.painel h3{font:400 1.05rem/1.4 var(--sans);font-weight:600;color:#F1E5D8;margin:0 0 8px}
+.painel p{margin:0 0 26px;color:#D2C2B4;line-height:1.75;max-width:60ch}
+.painel-anim{animation:painel .7s var(--ease)}
+@keyframes painel{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- Equipe: a estante ---------- */
+.equipe{background:var(--couro);color:#EEE6DA;overflow:hidden}
+.equipe::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 20% 10%,rgba(255,255,255,.06),transparent 60%);pointer-events:none}
+.equipe .titulo p{color:#C9C0B0}
+.fundador{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px);align-items:center;margin-bottom:clamp(70px,9vw,120px)}
+.fundador figure{margin:0;position:relative}
+.fundador figure::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--cobre)}
+.fundador img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.fundador blockquote{margin:0;font:400 clamp(1.5rem,2.8vw,2.4rem)/1.3 var(--serif-d);color:#F4ECE1;text-wrap:pretty}
+.fundador .assina{margin:28px 0 0;display:flex;gap:16px;align-items:center}
+.fundador .assina::before{content:"";width:46px;height:1px;background:var(--cobre)}
+.fundador .assina span{display:block;font:italic 1rem/1.4 var(--serif);color:var(--cobre-claro)}
+.fundador .assina strong{font-weight:600;font-size:1.02rem}
+.fundador .nota{margin:26px 0 0;color:#C9C0B0;max-width:52ch;font-size:.98rem}
+.estante-topo{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}
+.estante-topo h3{font:400 clamp(1.5rem,2.6vw,2.2rem)/1.15 var(--serif-d);margin:0}
+.estante-topo p{margin:0;color:#BDB3A3;font-size:.94rem;max-width:40ch}
+.so-mob{display:none}
+.estante{display:flex;gap:6px;height:clamp(440px,52vw,580px);padding-bottom:14px;border-bottom:10px solid #3A2117;box-shadow:0 18px 0 -8px rgba(0,0,0,.25)}
+.lombada{all:unset;box-sizing:border-box;position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;background:#2E1A14;transition:flex-grow .8s var(--ease)}
+.lombada:focus-visible{outline:2px solid var(--cobre-claro);outline-offset:3px}
+.lombada.ativa{flex-grow:6.2}
+.lombada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%;filter:grayscale(.55) brightness(.62) sepia(.3);transition:filter .8s var(--ease),transform 1.2s var(--ease);transform:scale(1.04)}
+.lombada:hover img{filter:grayscale(.2) brightness(.78) sepia(.15)}
+.lombada.ativa img{filter:none;transform:scale(1)}
+.lombada .sem-foto{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#4A1A1A 0 3px,#561E1F 3px 7px);display:grid;place-items:center}
+.lombada .sem-foto b{font:400 clamp(2.4rem,4vw,3.6rem)/1 var(--serif-d);color:rgba(210,164,124,.8);opacity:0;transition:opacity .6s}
+.lombada.ativa .sem-foto b{opacity:1}
+.lombada .vert{position:absolute;left:50%;bottom:22px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font:400 1.02rem/1 var(--serif);color:#F2E6D6;white-space:nowrap;letter-spacing:.02em;transition:opacity .4s;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.lombada .vert::after{content:"";display:inline-block;width:1px;height:28px;background:var(--cobre-claro);margin-top:12px;vertical-align:middle}
+.lombada.ativa .vert{opacity:0}
+.lombada .info{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 22px;background:linear-gradient(transparent,rgba(20,12,9,.92) 55%);opacity:0;transform:translateY(16px);transition:opacity .5s .25s,transform .6s .25s var(--ease)}
+.lombada.ativa .info{opacity:1;transform:none}
+.lombada .info strong{display:block;font:400 1.45rem/1.2 var(--serif-d);color:#FBF3E8;white-space:normal}
+.lombada .info em{display:block;font:italic .92rem/1.4 var(--serif);color:var(--cobre-claro);margin:4px 0 10px}
+.lombada .info span{display:block;font-size:.86rem;line-height:1.5;color:#D9CDBF;white-space:normal;max-width:44ch}
+
+/* ---------- Como começa ---------- */
+.inicio{background:var(--papel)}
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:p;border-top:1px solid var(--tinta)}
+.passos li{padding:30px 34px 10px 0;position:relative}
+.passos li+li{padding-left:34px;border-left:1px solid var(--linha-clara)}
+.passos li::before{counter-increment:p;content:counter(p);display:block;font:400 4.4rem/1 var(--serif-d);color:var(--cobre);margin-bottom:22px}
+.passos h3{font:400 1.45rem/1.25 var(--serif-d);margin:0 0 10px}
+.passos p{margin:0;color:var(--tinta-2);max-width:34ch}
+.inicio-cta{margin-top:56px;display:flex;flex-wrap:wrap;align-items:center;gap:22px 34px;padding:34px 38px;background:var(--mogno);color:#EADCCD}
+.inicio-cta p{margin:0;flex:1 1 320px;font:400 1.35rem/1.4 var(--serif-d);color:#F3E9DE}
+.inicio-cta small{display:block;font:400 .9rem/1.5 var(--sans);color:#B9A493;margin-top:6px}
+
+/* ---------- Reconhecimento ---------- */
+.reconhecimento{background:var(--marmore);overflow:hidden}
+.reconhecimento::before{content:"";position:absolute;inset:0;opacity:.3;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.016 .004' numOctaves='5' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .40 0 0 0 0 .36 0 0 0 -3.2 1.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");background-size:100% 100%}
+.reconhecimento .wrap{position:relative}
+.anos{display:grid;grid-template-columns:repeat(7,minmax(150px,1fr));gap:0;overflow-x:auto;scrollbar-width:thin;border-top:1px solid var(--tinta);padding-bottom:6px}
+.ano{padding:24px 22px 10px 0;border-right:1px solid var(--linha-clara);margin-right:22px}
+.ano:last-child{border-right:0}
+.ano h3{font:400 2.4rem/1 var(--serif-d);margin:0 0 16px;color:var(--bordo)}
+.ano ul{list-style:none;margin:0;padding:0}
+.ano li{font-size:.92rem;line-height:1.45;padding:7px 0;border-top:1px dotted rgba(126,82,51,.35)}
+.ano li:first-child{border-top:0;padding-top:0}
+.ano li b{font-weight:600}
+.selos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 34px;margin-top:56px;padding-top:34px;border-top:1px solid var(--linha-clara)}
+.selos img{height:64px;width:auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.05);opacity:.72;transition:filter .4s,opacity .4s}
+.selos img:hover{filter:none;opacity:1}
+
+/* ---------- Os sócios comentam ---------- */
+.comentam{background:var(--papel)}
+.comentam .topo-sec{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post{position:relative;background:#fff;padding:30px 30px 26px;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--tinta);border:1px solid #E5DED5;box-shadow:inset 0 0 0 10px #fff,inset 0 0 0 11px var(--linha-clara);transition:transform .5s var(--ease),box-shadow .5s}
+.post:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 10px #fff,inset 0 0 0 11px var(--cobre),0 24px 40px -28px rgba(34,17,13,.5)}
+.post .marca{color:var(--cobre-escuro);margin:8px auto 20px}
+.post .marca .l{font-size:9px}.post .marca .l2{font-size:7px}
+.post h3{font:400 clamp(1.3rem,1.9vw,1.6rem)/1.22 var(--serif-d);margin:0 0 22px;text-wrap:balance}
+.post .autor{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:auto}
+.post .autor p{margin:0;font-size:.9rem;line-height:1.45;color:var(--tinta-2);max-width:28ch}
+.post .autor b{display:block;color:var(--bordo);font-weight:600;font-size:.98rem}
+.post .autor img,.post .autor .ini{order:-1;width:84px;height:104px;object-fit:cover;object-position:50% 15%;flex:none;border:3px solid #fff;box-shadow:0 0 0 1px #E0D6CB}
+.post .autor .ini{display:grid;place-items:center;background:var(--bordo);color:#F1E5D8;font:400 1.5rem/1 var(--serif-d)}
+.post .tipo{position:absolute;top:20px;left:20px;font:italic 12px/1 var(--serif);color:var(--bordo);border:1px solid var(--bordo);padding:4px 7px}
+.post .rodape{font:400 12px/1.2 var(--serif);color:var(--cobre-escuro);margin-top:18px;padding-top:12px;border-top:1px solid var(--linha-clara);align-self:stretch}
+
+/* ---------- Contato ---------- */
+.contato{background:var(--mogno);color:#EADCCD}
+.contato-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
+.contato dl{margin:0 0 34px}
+.contato dl div{padding:16px 0;border-bottom:1px solid rgba(176,125,85,.25)}
+.contato dt{font:italic .95rem/1.4 var(--serif);color:var(--cobre-claro);margin-bottom:4px}
+.contato dd{margin:0;font-size:1.06rem;line-height:1.55;color:#F0E6DB}
+.contato dd a{text-decoration:none;border-bottom:1px solid rgba(176,125,85,.5)}
+.contato dd a:hover{border-color:var(--cobre-claro)}
+.mapa{position:relative;aspect-ratio:4/3.4;border:1px solid rgba(176,125,85,.45);padding:10px}
+.mapa iframe{width:100%;height:100%;border:0;filter:sepia(.55) saturate(.7) contrast(.95) brightness(.92)}
+
+.rodape-site{background:#180B08;color:#A6928A;padding:46px 0 120px;font-size:.88rem}
+.rodape-site .wrap{display:flex;flex-wrap:wrap;gap:26px 50px;justify-content:space-between;align-items:center}
+.rodape-site nav{display:flex;flex-wrap:wrap;gap:12px 26px}
+.rodape-site a{text-decoration:none}
+.rodape-site a:hover{color:var(--cobre-claro)}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-fixo{position:fixed;right:clamp(16px,2.4vw,30px);bottom:clamp(16px,2.4vw,30px);z-index:60;display:flex;align-items:center;gap:0;background:var(--cobre);color:var(--mogno);border:0;border-radius:40px;padding:0;height:62px;box-shadow:0 14px 34px -12px rgba(0,0,0,.55);overflow:hidden;transition:gap .4s var(--ease),background .3s,transform .5s var(--ease),opacity .5s;transform:translateY(120px);opacity:0}
+.wa-fixo.visivel{transform:none;opacity:1}
+.wa-fixo .ic{width:62px;height:62px;display:grid;place-items:center;flex:none}
+.wa-fixo svg{width:27px;height:27px}
+.wa-fixo .txt{max-width:0;overflow:hidden;white-space:nowrap;font-weight:600;font-size:15px;transition:max-width .5s var(--ease),padding .5s}
+.wa-fixo:hover,.wa-fixo:focus-visible{background:var(--cobre-claro)}
+.wa-fixo:hover .txt,.wa-fixo:focus-visible .txt{max-width:200px;padding-left:22px}
+.wa-fixo{flex-direction:row-reverse}
+.wa-fixo::before{content:"";position:absolute;right:0;top:0;width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 0 rgba(176,125,85,.6);animation:pulso 2.8s 3s 3}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(176,125,85,.55)}70%{box-shadow:0 0 0 18px rgba(176,125,85,0)}100%{box-shadow:0 0 0 0 rgba(176,125,85,0)}}
+
+/* ---------- Formulário de qualificação ---------- */
+dialog.triagem{border:0;padding:0;width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--papel);color:var(--tinta);box-shadow:0 40px 90px -30px rgba(0,0,0,.6);overflow:hidden}
+dialog.triagem[open]{display:flex;flex-direction:column;animation:modal .55s var(--ease)}
+dialog.triagem::backdrop{background:rgba(24,11,8,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+@keyframes modal{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.tri-cab{background:var(--mogno);color:#EADCCD;padding:26px 30px 0;position:relative}
+.tri-cab .marca{transform:scale(.9);transform-origin:left}
+.tri-fechar{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;background:none;color:#D9C6B5;font-size:28px;line-height:1;border-radius:50%}
+.tri-fechar:hover{background:rgba(255,255,255,.08)}
+.tri-cab h2{font:400 1.7rem/1.2 var(--serif-d);margin:20px 0 6px;color:#F5EBE0}
+.tri-cab p{margin:0 0 20px;font-size:.92rem;color:#BFA897}
+.progresso{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding-bottom:0}
+.progresso i{height:3px;background:rgba(176,125,85,.25);position:relative;overflow:hidden}
+.progresso i::after{content:"";position:absolute;inset:0;background:var(--cobre);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.progresso i.ok::after{transform:scaleX(1)}
+.tri-corpo{padding:28px 30px 8px;overflow-y:auto;flex:1}
+.etapa{display:none}
+.etapa.atual{display:block;animation:etapa .45s var(--ease)}
+@keyframes etapa{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.etapa-n{font:italic .9rem/1 var(--serif);color:var(--cobre-escuro);margin:0 0 8px}
+.etapa legend,.etapa h3{font:400 1.45rem/1.25 var(--serif-d);margin:0 0 18px;padding:0}
+.etapa .legend-sm{font:600 .92rem/1.4 var(--sans);margin-bottom:10px}
+.etapa fieldset{border:0;margin:0 0 22px;padding:0;min-width:0}
+.campo{display:grid;gap:7px;margin-bottom:18px}
+.campo label{font-weight:600;font-size:.92rem}
+.campo label small{font-weight:400;color:var(--tinta-2)}
+.campo input,.campo textarea{font:inherit;font-size:1rem;color:var(--tinta);background:#fff;border:1px solid #D8CDC1;border-radius:2px;padding:13px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
+.campo textarea{min-height:96px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:0;border-color:var(--cobre);box-shadow:0 0 0 3px rgba(176,125,85,.2)}
+.opcoes{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.opcoes.uma{grid-template-columns:1fr}
+.opcao{position:relative}
+.opcao input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opcao span{display:flex;align-items:center;gap:12px;min-height:54px;padding:12px 14px;background:#fff;border:1px solid #D8CDC1;font-size:.95rem;line-height:1.35;transition:border-color .2s,background .2s;cursor:pointer}
+.opcao span::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;border:1px solid #B9A897;transition:border .2s,background .2s}
+.opcao input:checked+span{border-color:var(--bordo);background:#FBF4EF;box-shadow:inset 0 0 0 1px var(--bordo)}
+.opcao input:checked+span::before{border:5px solid var(--bordo)}
+.opcao input:focus-visible+span{outline:2px solid var(--cobre);outline-offset:2px}
+.opcao:hover span{border-color:var(--cobre)}
+.erro{color:#A1262C;font-size:.88rem;margin:-6px 0 14px;min-height:1.2em}
+.resumo{background:#fff;border:1px solid #E3D9CE;padding:18px 20px;margin:0 0 16px}
+.resumo div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:7px 0;border-bottom:1px dotted #DCCFC2;font-size:.93rem}
+.resumo div:last-child{border-bottom:0}
+.resumo dt{color:var(--tinta-2)}
+.resumo dd{margin:0;font-weight:500}
+.lgpd{font-size:.82rem;color:var(--tinta-2);margin:0 0 6px}
+.tri-pe{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 30px 24px;border-top:1px solid #E5DCD2;background:var(--papel)}
+.tri-voltar{background:none;border:0;padding:10px 0;color:var(--tinta-2);font-weight:500}
+.tri-voltar:hover{color:var(--tinta)}
+.tri-voltar[hidden]{display:block;visibility:hidden}
+.tri-pe .btn{padding:15px 22px}
+.tri-pe .btn[hidden]{display:none}
+.btn-wa{background:#1F6E43;color:#fff}
+.btn-wa:hover{background:#185836}
+.enviado{text-align:center;padding:18px 0 22px}
+.enviado h3{font:400 1.5rem/1.25 var(--serif-d);margin:0 auto 10px;max-width:22ch}
+.enviado-acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+.enviado-acoes .btn-linha{color:var(--tinta)}
+.tri-pe[hidden]{display:none}
+.enviado .check{width:78px;height:78px;margin:0 auto 20px;border-radius:50%;border:1px solid var(--cobre);background:#fff;display:grid;place-items:center;animation:pop .6s var(--ease)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.enviado .check svg{width:30px;height:30px;stroke:var(--cobre-escuro);fill:none;stroke-width:2;stroke-dasharray:40;stroke-dashoffset:40;animation:check .8s .2s var(--ease) forwards}
+@keyframes check{to{stroke-dashoffset:0}}
+.enviado p{color:var(--tinta-2);max-width:42ch;margin:0 auto 10px}
+
+/* ---------- Revelação ao rolar (só onde há desenho de linhas) ---------- */
+[data-revela]{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+[data-revela].is-in{opacity:1;transform:none}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1020px){
+  .nav{position:fixed;inset:0;background:var(--mogno);flex-direction:column;justify-content:center;gap:26px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+  .nav a{font:400 1.8rem/1.2 var(--serif-d)}
+  .nav .btn{font:600 18px/1 var(--sans);margin-top:12px}
+  .menu-aberto .nav{opacity:1;visibility:visible}
+  .menu-btn{display:block;z-index:2}
+  .casa .wrap,.fundador,.contato-grid,.painel{grid-template-columns:1fr}
+  .eixo ol{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto}
+  .posts{grid-template-columns:repeat(2,1fr)}
+  .fundador figure{max-width:440px}
+  .hero-foto::after{background:linear-gradient(90deg,rgba(28,13,10,.94),rgba(28,13,10,.6)),linear-gradient(0deg,rgba(28,13,10,.95),rgba(28,13,10,0) 45%)}
+}
+
+/* Celular: tudo centralizado e nenhuma fonte abaixo de 18px */
+@media (max-width:760px){
+  body{font-size:18px}
+  .marca .l{font-size:11px;gap:7px}.marca .l2{font-size:8.2px}
+  .secao{text-align:center}
+
+  .btn,.nav .btn,.hero-lead,.hero-legenda,.hero-dados dd,.titulo p,.casa-texto p,.ficha dt,.ficha dd,.colagem figcaption,
+  .area-resumo,.area-in p,.area-in li,.quem,.rosto,.btn-area,.no .nome,.painel p,.painel h3,.estante-topo p,
+  .lombada .info em,.lombada .info span,.fundador .nota,.fundador .assina span,.fundador .assina strong,.rosto .ini,.passos p,.inicio-cta small,
+  .ano li,.post .autor p,.post .autor b,.post .tipo,.post .rodape,.contato dt,.contato dd,
+  .rodape-site,.rodape-site a,.rodape-site p,.tri-cab p,.etapa-n,.campo label,.campo input,.campo textarea,
+  .opcao span,.erro,.resumo div,.lgpd,.tri-voltar,.enviado p,.etapa .legend-sm,.campo label small{font-size:18px}
+
+  /* hero */
+  .hero-foto img{object-position:50% 40%}
+  .hero-foto::after{background:linear-gradient(180deg,rgba(28,13,10,.82),rgba(28,13,10,.7) 40%,rgba(28,13,10,.96))}
+  .hero-in{align-items:center;text-align:center;padding-top:120px}
+  .hero-marca{margin-left:auto;margin-right:auto;justify-items:center}
+  .hero-marca i{transform-origin:center}
+  .hero-t1{font-size:clamp(2.8rem,13vw,4rem);max-width:none}
+  .hero-t2{font-size:clamp(1.6rem,7vw,2.1rem)}
+  .hero-meio{grid-template-columns:1fr;justify-items:center;gap:22px}
+  .hero-lead{margin-left:auto;margin-right:auto}
+  .hero-acoes{justify-content:center;flex-direction:column;align-items:stretch;width:100%}
+  .hero-acoes .btn{justify-content:center}
+  .hero-legenda{writing-mode:horizontal-tb;rotate:none;border-left:0;padding:0}
+  .hero-dados{grid-template-columns:1fr;width:100%}
+  .hero-dados div,.hero-dados div+div{padding:18px 0;border-left:0}
+  .hero-dados div+div{border-top:1px solid rgba(176,125,85,.25)}
+  .faixa span{font-size:1.5rem}
+
+  /* títulos */
+  .titulo .duplo{margin-left:auto;margin-right:auto;justify-items:center}
+  .titulo .duplo i{transform-origin:center}
+  .titulo h2{margin-left:auto;margin-right:auto}
+  .titulo p{margin-left:auto;margin-right:auto}
+
+  /* a casa */
+  .casa-texto p{margin-left:auto;margin-right:auto}
+  .casa-texto p:first-of-type::first-letter{float:none;font:inherit;margin:0;color:inherit}
+  .ficha div{grid-template-columns:1fr;gap:2px}
+  .colagem .arco{display:none}
+  .colagem figcaption{left:0;right:0}
+
+  /* atuação */
+  .atuacao .topo-sec,.comentam .topo-sec{grid-template-columns:1fr;justify-items:center}
+  .area-cab{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px;padding:26px 0}
+  .area-cab:hover .area-nome,.aberta .area-nome{transform:none}
+  .area-resumo{grid-column:auto}
+  .area-sinal{grid-row:auto;grid-column:auto}
+  .area-in{grid-template-columns:1fr;gap:14px;text-align:center}
+  .area-in p{margin-left:auto;margin-right:auto}
+  .area-in ul{columns:1}
+  .area-in li{padding-left:0}
+  .area-in li::before{display:none}
+  .rostos{justify-content:center}
+
+  /* tribunais */
+  .eixo-linha{display:none}
+  .eixo ol{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin:0 calc(var(--pad) * -1);padding-left:var(--pad);padding-right:var(--pad)}
+  .eixo li{flex:0 0 auto;scroll-snap-align:center}
+  .no{justify-items:center;text-align:center;padding:16px 18px;border:1px solid rgba(176,125,85,.3);min-width:170px}
+  .no .ponto{display:none}
+  .no .tempo{width:100%}
+  .no[aria-selected="true"]{border-color:var(--cobre);background:rgba(176,125,85,.12)}
+  .painel{justify-items:center;text-align:center;gap:20px}
+  .painel p{margin-left:auto;margin-right:auto}
+
+  /* equipe */
+  .fundador{justify-items:center;text-align:center}
+  .fundador figure{margin:0 auto;width:86%}
+  .fundador .assina{justify-content:center;flex-direction:column;gap:12px}
+  .fundador .nota{margin-left:auto;margin-right:auto}
+  .estante-topo{flex-direction:column;align-items:center;text-align:center}
+  .estante{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;border-bottom:0;box-shadow:none;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 12px}
+  .lombada,.lombada.ativa{flex:0 0 80vw;height:min(118vw,560px);scroll-snap-align:center}
+  .lombada img{filter:none;transform:none}
+  .lombada .vert{display:none}
+  .lombada .info{opacity:1;transform:none;text-align:center}
+  .lombada .info span{margin:0 auto}
+  .lombada .sem-foto b{opacity:1}
+  .so-mob{display:inline}.so-desk{display:none}
+  .estante,.eixo ol,.anos{scrollbar-width:none}
+  .estante::-webkit-scrollbar,.eixo ol::-webkit-scrollbar,.anos::-webkit-scrollbar{display:none}
+
+  /* como começa */
+  .passos{grid-template-columns:1fr}
+  .passos li,.passos li+li{padding:28px 0;border-left:0;border-bottom:1px solid var(--linha-clara)}
+  .passos li::before{font-size:3.4rem;margin-bottom:12px}
+  .passos p{margin:0 auto}
+  .inicio-cta{padding:30px 22px;flex-direction:column;text-align:center}
+  .inicio-cta p{flex:none}
+  .inicio-cta .btn{width:100%;justify-content:center}
+
+  /* reconhecimento */
+  .anos{grid-template-columns:repeat(7,minmax(210px,1fr))}
+  .ano{text-align:center;padding-right:16px;margin-right:16px}
+  .selos{justify-content:center}
+  .selos img{height:58px}
+
+  /* posts */
+  .posts{grid-template-columns:1fr}
+  .post .tipo{position:static;align-self:center;margin-bottom:14px}
+
+  /* contato e rodapé */
+  .contato dl{text-align:center}
+  .contato .btn{width:100%;justify-content:center}
+  .rodape-site .wrap{flex-direction:column;justify-content:center;text-align:center}
+  .rodape-site nav{justify-content:center}
+
+  /* formulário */
+  .tri-cab{padding:22px 20px 0;text-align:center}
+  .tri-cab .marca{transform:none;margin:0 auto}
+  .tri-cab h2{font-size:1.6rem}
+  .tri-corpo{padding:22px 20px 6px;text-align:center}
+  .etapa legend{width:100%;text-align:center}
+  .campo{justify-items:center}
+  .campo input,.campo textarea{text-align:center}
+  .opcoes{grid-template-columns:1fr}
+  .opcao span{justify-content:center;text-align:center}
+  .resumo div{grid-template-columns:1fr;gap:2px}
+  .tri-pe{padding:14px 20px 18px;flex-direction:column-reverse;align-items:stretch;gap:6px}
+  .tri-pe .btn{justify-content:center}
+  .tri-voltar[hidden]{display:none}
+  .enviado-acoes{flex-direction:column;align-items:stretch}
+  .enviado-acoes .btn{justify-content:center}
+
+  .wa-fixo{height:58px}.wa-fixo .ic{width:58px;height:58px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .hero-foto img{transform:none}
+  .faixa-trilho{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Eduardo Ferrão Advogados Associados, início">
+      <span class="l">EDUARDO FERRÃO</span><span class="m"></span><span class="l l2">ADVOGADOS ASSOCIADOS</span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#escritorio">Escritório</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#tribunais">Tribunais</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#reconhecimento">Reconhecimento</a>
+      <a href="#contato">Contato</a>
+      <button class="btn btn-cobre" data-abre-triagem>Falar no WhatsApp</button>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero-foto" aria-hidden="true"><img src="assets/escritorio/biblioteca-hd.jpg" alt="" fetchpriority="high"></div>
+  <div class="persianas" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-marca" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h1 id="h1"><span class="hero-t1" data-palavras>Seriedade e compromisso</span><span class="hero-t2" data-palavras>até a última instância</span></h1>
+    <div class="hero-meio">
+      <div class="hero-fade" style="--d:1.75s">
+        <p class="hero-lead">Escritório boutique em Brasília, com atuação predominante no Supremo Tribunal Federal e no Superior Tribunal de Justiça. Atendemos empresas e pessoas em causas cíveis, empresariais, tributárias, regulatórias e eleitorais, do primeiro parecer ao julgamento final.</p>
+        <div class="hero-acoes">
+          <button class="btn btn-cobre" data-abre-triagem>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>
+            Falar com o escritório
+          </button>
+          <a class="btn btn-linha" href="#atuacao">Ver áreas de atuação</a>
+        </div>
+      </div>
+      <p class="hero-legenda hero-fade" style="--d:2.2s">Biblioteca do escritório, Lago Sul</p>
+    </div>
+    <dl class="hero-dados hero-fade" style="--d:2.05s">
+      <div><dt>STF e STJ</dt><dd>Atuação predominante nos tribunais superiores</dd></div>
+      <div><dt>Band 1, Chambers</dt><dd>Resolução de Disputas, Chambers Brazil: Regions 2025</dd></div>
+      <div><dt>Lago Sul, Brasília</dt><dd>Atendimento presencial e por videochamada</dd></div>
+    </dl>
+  </div>
+</section>
+<div class="faixa" aria-hidden="true"><div class="faixa-trilho" id="faixa"></div></div>
+
+<!-- A CASA -->
+<section class="secao casa" id="escritorio" aria-labelledby="t-casa">
+  <div class="wrap">
+    <div class="casa-texto">
+      <div class="titulo" data-observa>
+        <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+        <h2 id="t-casa">Um escritório que funciona dentro de uma casa</h2>
+      </div>
+      <p>No Lago Sul, a cerca de vinte minutos dos tribunais superiores, o Eduardo Ferrão Advogados Associados recebe clientes em uma casa, entre biblioteca, salas reservadas e um acervo jurídico extenso. A escolha diz muito sobre como trabalhamos: com tempo para estudar cada caso e discrição para tratá-lo.</p>
+      <p>Somos um escritório multidisciplinar. A experiência dos sócios fundadores convive com advogados de formações distintas, e cada causa é conduzida considerando o negócio, a cultura e as metas de quem nos procura.</p>
+      <dl class="ficha">
+        <div><dt>Onde atuamos</dt><dd>STF e STJ, com presença no TSE, nos TREs, no TCU e no TCDF</dd></div>
+        <div><dt>Quem atende</dt><dd>15 advogados, entre sócios e associados</dd></div>
+        <div><dt>Estrutura</dt><dd>Biblioteca própria e centro de documentação e tecnologia</dd></div>
+      </dl>
+    </div>
+    <div class="colagem" data-observa>
+      <svg class="arco" viewBox="0 0 200 200" aria-hidden="true"><path pathLength="1" d="M200 0 A200 200 0 0 0 0 200"/><path pathLength="1" d="M200 40 A160 160 0 0 0 40 200"/></svg>
+      <figure class="f1"><img src="assets/escritorio/recepcao-marmore.jpg" alt="Recepção com painel de mármore e o nome do escritório em letras douradas" loading="lazy"><figcaption>Recepção</figcaption></figure>
+      <figure class="f2"><img src="assets/escritorio/sala-chesterfield.jpg" alt="Sala de espera com sofás Chesterfield e parede em xadrez" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
+      <figure class="f3"><img src="assets/escritorio/arte.jpg" alt="Detalhe de pintura sacra em moldura dourada no escritório" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ATUAÇÃO -->
+<section class="secao atuacao" id="atuacao" aria-labelledby="t-atuacao">
+  <div class="wrap">
+    <div class="topo-sec">
+      <div class="titulo" data-observa>
+        <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+        <h2 id="t-atuacao">Áreas de atuação</h2>
+        <p>Contencioso e consultivo para pessoas físicas e jurídicas, domiciliadas no Brasil ou no exterior. Abra uma área para ver o que fazemos e quem conduz.</p>
+      </div>
+    </div>
+    <ul class="areas" id="areas"></ul>
+  </div>
+</section>
+
+<!-- TRIBUNAIS -->
+<section class="secao escuro tribunais" id="tribunais" aria-labelledby="t-trib">
+  <svg class="colunata" id="colunata" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="wrap" style="position:relative">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-trib">Brasília é onde as causas terminam. É onde estamos.</h2>
+      <p>Os tribunais superiores e de contas ficam a cerca de vinte minutos do escritório. Isso permite acompanhar pautas, despachar com gabinetes e sustentar oralmente sem intermediários.</p>
+    </div>
+    <div class="eixo">
+      <span class="eixo-linha" id="eixo-linha"></span>
+      <ol role="tablist" aria-label="Tribunais" id="nos"></ol>
+    </div>
+    <div class="painel" role="tabpanel" id="painel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="secao equipe" id="equipe" aria-labelledby="t-equipe">
+  <div class="wrap" style="position:relative">
+    <div class="fundador">
+      <figure data-revela><img src="assets/equipe/eduardo-ferrao.jpg" alt="Eduardo Antonio Lucho Ferrão, sócio fundador, diante da biblioteca do escritório" loading="lazy"></figure>
+      <div>
+        <div class="titulo" data-observa style="margin-bottom:30px">
+          <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+          <h2 id="t-equipe">Equipe</h2>
+        </div>
+        <blockquote>Buscamos soluções jurídicas que respeitem as particularidades, o negócio e as metas de cada cliente.</blockquote>
+        <p class="assina"><span><strong>Eduardo Antonio Lucho Ferrão</strong><span>Sócio fundador</span></span></p>
+        <p class="nota">Reconhecido individualmente pela Chambers Brazil, o fundador lidera um time de advogados formados em centros de referência e em constante especialização.</p>
+      </div>
+    </div>
+    <div class="estante-topo">
+      <h3>Sócios e associados</h3>
+      <p><span class="so-desk">Passe o cursor sobre cada nome para ver as áreas de atuação.</span><span class="so-mob">Deslize para o lado para ver toda a equipe.</span></p>
+    </div>
+    <div class="estante" id="estante" role="list"></div>
+  </div>
+</section>
+
+<!-- COMO COMEÇA -->
+<section class="secao inicio" aria-labelledby="t-inicio">
+  <div class="wrap">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-inicio">Como começa o atendimento</h2>
+    </div>
+    <ol class="passos">
+      <li><h3>Você descreve a situação</h3><p>Pelo formulário de WhatsApp, em poucas perguntas: tipo de cliente, área, fase do caso e prazo.</p></li>
+      <li><h3>O caso vai para a área certa</h3><p>Um advogado da área avalia prazos, riscos e os documentos necessários para a primeira conversa.</p></li>
+      <li><h3>Reunião reservada</h3><p>No escritório, no Lago Sul, ou por videochamada. Você sai com uma proposta clara de atuação.</p></li>
+    </ol>
+    <div class="inicio-cta">
+      <p>Tem um prazo correndo ou uma decisão a tomar?<small>O formulário leva cerca de um minuto e abre a conversa já com as informações do seu caso.</small></p>
+      <button class="btn btn-cobre" data-abre-triagem><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Iniciar atendimento</button>
+    </div>
+  </div>
+</section>
+
+<!-- RECONHECIMENTO -->
+<section class="secao reconhecimento" id="reconhecimento" aria-labelledby="t-rec">
+  <div class="wrap">
+    <div class="titulo" data-observa>
+      <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+      <h2 id="t-rec">Reconhecimento, ano a ano</h2>
+      <p>Rankings e certificações que acompanham a trajetória do escritório desde 2020.</p>
+    </div>
+    <div class="anos" tabindex="0" aria-label="Linha do tempo de prêmios">
+      <div class="ano"><h3>2020</h3><ul><li>President Choice Awards</li></ul></div>
+      <div class="ano"><h3>2021</h3><ul><li>Global Awards Winner</li><li>Top Lawyers 2021–2022</li></ul></div>
+      <div class="ano"><h3>2022</h3><ul><li><b>Chambers Brazil</b></li><li>Análise Diversidade e Inclusão</li><li>Prática Reconhecida, Análise DNA+ Fenalaw</li><li>Global Excellence Awards</li></ul></div>
+      <div class="ano"><h3>2023</h3><ul><li><b>Chambers Brazil</b></li><li>The Law Awards</li><li>Ranking Análise Advocacia Regional</li><li>Certificado AB2L Escritório 4.0</li></ul></div>
+      <div class="ano"><h3>2024</h3><ul><li><b>Chambers Brazil</b></li><li>Leaders League, Ranked Firm</li><li>AB2L Infinite de Inovação Jurídica</li><li>Análise Diversidade e Inclusão</li></ul></div>
+      <div class="ano"><h3>2025</h3><ul><li><b>Chambers Brazil: Regions, Band 1 em Resolução de Disputas</b></li><li>Certificação AB2L</li></ul></div>
+      <div class="ano"><h3>2026</h3><ul><li>Leaders League</li><li>Certificação AB2L</li></ul></div>
+    </div>
+    <div class="selos">
+      <img src="assets/selos/chambers-2023.png" alt="Chambers Brazil 2023" loading="lazy">
+      <img src="assets/selos/leaders-league-2024.png" alt="Leaders League Ranked Firm 2024" loading="lazy">
+      <img src="assets/selos/top-lawyers.png" alt="Top Lawyers" loading="lazy">
+      <img src="assets/selos/ab2l-2023.png" alt="Certificado AB2L Escritório 4.0" loading="lazy">
+      <img src="assets/selos/analise-regional-2023.png" alt="Ranking Análise Advocacia Regional 2023" loading="lazy">
+      <img src="assets/selos/latin-american-quality.png" alt="Latin American Quality Institute" loading="lazy">
+      <img src="assets/selos/pratica-reconhecida-2022.png" alt="Prática Reconhecida 2022" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- OS SÓCIOS COMENTAM -->
+<section class="secao comentam" aria-labelledby="t-com">
+  <div class="wrap">
+    <div class="topo-sec">
+      <div class="titulo" data-observa>
+        <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+        <h2 id="t-com">Casos e análises da equipe</h2>
+        <p>Decisões em que atuamos e temas que nossos advogados comentam na imprensa jurídica.</p>
+      </div>
+      <a class="btn btn-linha" href="https://www.instagram.com/eduardoferraoadvogados/" target="_blank" rel="noopener" style="margin-bottom:clamp(28px,4vw,48px)">Acompanhar no Instagram</a>
+    </div>
+    <div class="posts" id="posts"></div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="secao escuro contato" id="contato" aria-labelledby="t-contato">
+  <div class="wrap">
+    <div class="contato-grid">
+      <div>
+        <div class="titulo" data-observa>
+          <div class="duplo" aria-hidden="true"><i></i><i></i></div>
+          <h2 id="t-contato">Visite a casa</h2>
+          <p>Reuniões presenciais com agendamento prévio. Atendemos também por videochamada.</p>
+        </div>
+        <dl>
+          <div><dt>Endereço</dt><dd>SHIS QL 14, Conjunto 05, Casa 17<br>Lago Sul, Brasília/DF, CEP 71640-055</dd></div>
+          <div><dt>Telefone</dt><dd><a href="tel:+556121027898">(61) 2102-7898</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="#" data-abre-triagem>(61) 2102-7805</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:escritorio@eduardoferrao.adv.br">escritorio@eduardoferrao.adv.br</a></dd></div>
+        </dl>
+        <button class="btn btn-cobre" data-abre-triagem><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Agendar pelo WhatsApp</button>
+      </div>
+      <div class="mapa" data-revela>
+        <iframe title="Mapa: SHIS QL 14, Lago Sul, Brasília" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=SHIS+QL+14+Conjunto+5+Casa+17+Lago+Sul+Bras%C3%ADlia+DF&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape-site">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Voltar ao início"><span class="l">EDUARDO FERRÃO</span><span class="m"></span><span class="l l2">ADVOGADOS ASSOCIADOS</span></a>
+    <nav aria-label="Rodapé">
+      <a href="https://eduardoferrao.adv.br/wp-content/uploads/2024/04/codigo-de-etica-e-conduta-2024.pdf" target="_blank" rel="noopener">Código de ética e conduta</a>
+      <a href="https://eduardoferrao.adv.br/wp-content/uploads/2025/10/ELF_politica_de_privacidade_2025.pdf" target="_blank" rel="noopener">Política de privacidade</a>
+      <a href="https://www.instagram.com/eduardoferraoadvogados/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/eduardo-antonio-lucho-ferr%C3%A3o-advogados-associados/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+    <p style="margin:0">© <span id="ano"></span> Eduardo Ferrão Advogados Associados</p>
+  </div>
+</footer>
+
+<button class="wa-fixo" data-abre-triagem aria-label="Falar no WhatsApp">
+  <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg></span>
+  <span class="txt">Falar no WhatsApp</span>
+</button>
+
+<!-- FORMULÁRIO DE QUALIFICAÇÃO -->
+<dialog class="triagem" id="triagem" aria-labelledby="tri-titulo">
+  <div class="tri-cab">
+    <span class="marca" aria-hidden="true"><span class="l">EDUARDO FERRÃO</span><span class="m"></span><span class="l l2">ADVOGADOS ASSOCIADOS</span></span>
+    <button class="tri-fechar" type="button" aria-label="Fechar" data-fecha>&times;</button>
+    <h2 id="tri-titulo">Atendimento pelo WhatsApp</h2>
+    <p>Responda algumas perguntas e a conversa já começa com o essencial do seu caso.</p>
+    <div class="progresso" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <form class="tri-corpo" id="tri-form" novalidate>
+    <!-- 1 -->
+    <div class="etapa" data-etapa="1">
+      <p class="etapa-n">Etapa 1 de 5</p>
+      <div class="campo">
+        <label for="f-nome">Como podemos chamar você?</label>
+        <input id="f-nome" name="nome" autocomplete="name" placeholder="Seu nome" maxlength="80">
+      </div>
+      <fieldset>
+        <legend class="legend-sm">Você fala em nome de</legend>
+        <div class="opcoes">
+          <label class="opcao"><input type="radio" name="perfil" value="Pessoa física"><span>Mim mesmo, pessoa física</span></label>
+          <label class="opcao"><input type="radio" name="perfil" value="Empresa"><span>Uma empresa</span></label>
+          <label class="opcao"><input type="radio" name="perfil" value="Ente público ou entidade"><span>Ente público ou entidade</span></label>
+          <label class="opcao"><input type="radio" name="perfil" value="Escritório parceiro"><span>Outro escritório de advocacia</span></label>
+        </div>
+      </fieldset>
+      <p class="erro" role="alert"></p>
+    </div>
+    <!-- 2 -->
+    <div class="etapa" data-etapa="2">
+      <p class="etapa-n">Etapa 2 de 5</p>
+      <fieldset>
+        <legend>Qual é o assunto?</legend>
+        <div class="opcoes" id="op-areas"></div>
+      </fieldset>
+      <p class="erro" role="alert"></p>
+    </div>
+    <!-- 3 -->
+    <div class="etapa" data-etapa="3">
+      <p class="etapa-n">Etapa 3 de 5</p>
+      <fieldset>
+        <legend>Em que fase está o caso?</legend>
+        <div class="opcoes uma">
+          <label class="opcao"><input type="radio" name="fase" value="Ainda não há processo, busco orientação"><span>Ainda não há processo, busco orientação ou prevenção</span></label>
+          <label class="opcao"><input type="radio" name="fase" value="Processo em 1ª ou 2ª instância"><span>Há processo em primeira ou segunda instância</span></label>
+          <label class="opcao"><input type="radio" name="fase" value="Processo no STF, STJ ou TSE"><span>Há processo no STF, STJ ou TSE</span></label>
+          <label class="opcao"><input type="radio" name="fase" value="Processo em tribunal de contas ou administrativo"><span>Há processo em tribunal de contas ou na esfera administrativa</span></label>
+        </div>
+      </fieldset>
+      <p class="erro" role="alert"></p>
+    </div>
+    <!-- 4 -->
+    <div class="etapa" data-etapa="4">
+      <p class="etapa-n">Etapa 4 de 5</p>
+      <fieldset>
+        <legend>Existe algum prazo correndo?</legend>
+        <div class="opcoes">
+          <label class="opcao"><input type="radio" name="prazo" value="Sim, nos próximos 5 dias"><span>Sim, nos próximos 5 dias</span></label>
+          <label class="opcao"><input type="radio" name="prazo" value="Sim, ainda este mês"><span>Sim, ainda este mês</span></label>
+          <label class="opcao"><input type="radio" name="prazo" value="Não há prazo imediato"><span>Não há prazo imediato</span></label>
+          <label class="opcao"><input type="radio" name="prazo" value="Não sei informar"><span>Não sei informar</span></label>
+        </div>
+      </fieldset>
+      <div class="campo">
+        <label for="f-cidade">Cidade e estado <small>(opcional)</small></label>
+        <input id="f-cidade" name="cidade" autocomplete="address-level2" placeholder="Ex.: Brasília/DF" maxlength="60">
+      </div>
+      <div class="campo">
+        <label for="f-resumo">Resumo em poucas linhas <small>(opcional)</small></label>
+        <textarea id="f-resumo" name="resumo" maxlength="500" placeholder="Não inclua dados sensíveis. Os detalhes podem ficar para a conversa."></textarea>
+      </div>
+      <p class="erro" role="alert"></p>
+    </div>
+    <!-- 5 -->
+    <div class="etapa" data-etapa="5">
+      <p class="etapa-n">Etapa 5 de 5</p>
+      <h3>Confira antes de enviar</h3>
+      <dl class="resumo" id="resumo"></dl>
+      <p class="lgpd">Nada é armazenado neste site. As informações seguem apenas na mensagem que você enviará pelo WhatsApp, conforme a nossa política de privacidade.</p>
+    </div>
+    <!-- fim -->
+    <div class="etapa" data-etapa="6">
+      <div class="enviado" role="status">
+        <div class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h3>Tudo certo! Sua conversa foi aberta no WhatsApp</h3>
+        <p>Confira a mensagem preparada e toque em enviar para falar com a equipe.</p>
+        <div class="enviado-acoes">
+          <a class="btn btn-wa" id="wa-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Ir para o WhatsApp novamente</a>
+          <button type="button" class="btn btn-linha" id="tri-refazer">Refazer formulário</button>
+        </div>
+      </div>
+    </div>
+  </form>
+  <div class="tri-pe">
+    <button type="button" class="tri-voltar" id="tri-voltar">Voltar</button>
+    <button type="button" class="btn btn-cobre" id="tri-seguir">Continuar</button>
+  </div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</svg>
+
+<script>
+(()=>{
+const WHATSAPP = '556121027805';
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- Dados ---------- */
+const ADV = {
+  eduardo:{n:'Eduardo Ferrão',s:'Eduardo Ferrão',c:'Sócio fundador',f:'eduardo-ferrao',a:'Contencioso estratégico e tribunais superiores'},
+  bruno:{n:'Bruno Beserra Mota',s:'Bruno Mota',f:'bruno-mota',a:'Comercial, empresarial, civil e contratos, regulatório, direito digital e proteção de dados'},
+  edson:{n:'Edson Queiroz B. Junior',s:'Edson Queiroz',f:'edson-queiroz',a:'Mercado financeiro, valores mobiliários, societário, fusões e incorporações, agronegócio'},
+  eliseu:{n:'Eliseu Klein',s:'Eliseu Klein',f:'eliseu-klein',a:'Direito eleitoral, civil e contratos, agronegócio'},
+  helena:{n:'Helena de Oliveira Pinheiro',s:'Helena Pinheiro',f:'helena-pinheiro',a:'Responsabilidade civil, direito digital e proteção de dados, regulatório'},
+  jose:{n:'José Rollemberg Leite Neto',s:'José Rollemberg',f:'jose-rollemberg',a:'Constitucional, eleitoral, concorrencial, propriedade intelectual, TCU, empresarial, direito digital'},
+  lucas:{n:'Lucas Rabelo Campos',s:'Lucas Campos',f:'lucas-campos',a:'Administrativo, regulatório e infraestrutura, tributário'},
+  luiz:{n:'Luiz Felipe Bulus',s:'Luiz Felipe Bulus',f:'luiz-felipe-bulus',a:'Administrativo, regulatório e infraestrutura, tributário, empresarial, TCU, concorrencial, portuário'},
+  maria:{n:'Maria Eduarda Lemos Faleiro',s:'Maria Eduarda Lemos',f:null,a:'Administrativo, tributário, empresarial, constitucional'},
+  matheus:{n:'Matheus Annes Ferrão',s:'Matheus Ferrão',f:null,a:'Contencioso e tribunais superiores'},
+  rannery:{n:'Rannery Lincoln Gonçalves',s:'Rannery Gonçalves',f:'rannery-goncalves',a:'Administrativo, regulatório e infraestrutura, empresarial, societário, agronegócio'},
+  rodrigo:{n:'Rodrigo Rocha de Souza',s:'Rodrigo Rocha de Souza',f:'rodrigo-souza',a:'Civil e contratos, responsabilidade civil, empresarial, propriedade intelectual'},
+  thiago:{n:'Thiago Peleja Vizeu Lima',s:'Thiago Peleja',f:'thiago-lima',a:'Penal empresarial, tribunais de contas, administrativo, tributário'},
+  vanessa:{n:'Vanessa Alves Pereira Barbosa',s:'Vanessa Barbosa',f:'vanessa-barbosa',a:'Administrativo, empresarial, regulatório'},
+  vitoria:{n:'Vitória Marinho Ribas Braga',s:'Vitória Braga',f:'vitoria-braga',a:'Processo civil, empresarial, constitucional'}
+};
+const iniciais = n => n.split(' ').filter(p=>p.length>2).slice(0,2).map(p=>p[0]).join('');
+const foto = k => ADV[k].f ? `assets/equipe/${ADV[k].f}.jpg` : null;
+
+const AREAS = [
+  {n:'Contencioso estratégico e tribunais superiores', r:'Recursos, ações originárias, sustentação oral e arbitragem',
+   p:'Representamos pessoas e empresas, no Brasil ou no exterior, perante o Judiciário, a arbitragem e outros meios de solução de disputas. O centro da atuação está no STF e no STJ, onde a causa costuma ser decidida em definitivo.',
+   l:['Recursos especial e extraordinário','Memoriais e despachos com gabinetes','Sustentação oral','Reclamações e mandados de segurança','Arbitragem e mediação','Responsabilidade civil'], q:['eduardo','jose','vitoria','rodrigo','matheus','helena']},
+  {n:'Empresarial, societário e mercado de capitais', r:'Operações, contratos, M&A e disputas entre sócios',
+   p:'Apoio jurídico para a rotina e para os momentos decisivos das empresas: estruturação societária, fusões e incorporações, operações no mercado financeiro e de valores mobiliários, contratos complexos e defesa concorrencial.',
+   l:['Fusões e incorporações','Mercado financeiro e valores mobiliários','Acordos de sócios e governança','Contratos comerciais','Direito concorrencial','Propriedade intelectual','Recuperação judicial'], q:['edson','bruno','rannery','rodrigo','luiz','jose']},
+  {n:'Administrativo, regulatório e infraestrutura', r:'Contratos públicos, licitações e agências reguladoras',
+   p:'Assessoria a empresas que contratam com o poder público ou atuam em setores regulados, da licitação à execução do contrato, incluindo processos perante agências e a defesa em ações de improbidade administrativa.',
+   l:['Licitações e contratos administrativos','Concessões e infraestrutura','Agências reguladoras','Setor portuário','Improbidade administrativa','Processos administrativos sancionadores'], q:['lucas','luiz','rannery','vanessa','helena','maria']},
+  {n:'Tribunais de contas', r:'Defesa perante o TCU e o TCDF',
+   p:'Defesa de gestores públicos e de empresas contratadas pela administração em auditorias, tomadas de contas especiais e representações, com acompanhamento direto das sessões em Brasília.',
+   l:['Tomadas de contas especiais','Auditorias e representações','Recursos e pedidos de reexame','Defesa de gestores','Contratos sob fiscalização'], q:['jose','luiz','thiago']},
+  {n:'Tributário', r:'Consultivo e contencioso, administrativo e judicial',
+   p:'Atuação em tributos federais, estaduais e municipais, em todas as instâncias: planejamento, defesa em autuações no CARF e nos conselhos estaduais, e teses tributárias nos tribunais superiores.',
+   l:['Planejamento tributário','Defesa em autos de infração','CARF e conselhos estaduais','Teses nos tribunais superiores','Precatórios e créditos tributários'], q:['lucas','luiz','maria','thiago']},
+  {n:'Eleitoral', r:'Candidatos, partidos e coligações no TSE e nos TREs',
+   p:'Consultoria preventiva e contencioso eleitoral, do registro de candidatura à prestação de contas, com atuação no Tribunal Superior Eleitoral e nos Tribunais Regionais.',
+   l:['Registro de candidaturas','Prestação de contas','Ações de investigação judicial eleitoral','Propaganda eleitoral','Consultoria a partidos'], q:['eliseu','jose']},
+  {n:'Direito digital e proteção de dados', r:'LGPD, plataformas e responsabilidade on-line',
+   p:'Programas de adequação à LGPD, contratos de tecnologia e defesa em incidentes envolvendo dados pessoais, plataformas digitais e responsabilidade civil na internet.',
+   l:['Adequação à LGPD','Incidentes com dados pessoais','Contratos de tecnologia','Responsabilidade de plataformas'], q:['bruno','helena','jose','luiz']},
+  {n:'Agronegócio', r:'Contratos, crédito rural e estrutura societária no campo',
+   p:'Assessoria a produtores, cooperativas e empresas do agronegócio em contratos, garantias, operações de crédito, questões fundiárias e organização societária de grupos familiares.',
+   l:['Contratos agrários','Crédito rural e garantias','Holdings e sucessão familiar','Questões fundiárias'], q:['edson','eliseu','rannery']},
+  {n:'Penal empresarial', r:'Defesa de empresas e executivos',
+   p:'Defesa técnica de empresas e seus dirigentes em investigações e ações penais ligadas à atividade empresarial, com atenção à interface com processos administrativos e de contas.',
+   l:['Crimes contra a ordem tributária','Investigações e inquéritos','Defesa de executivos','Compliance e prevenção'], q:['thiago']}
+];
+
+const TRIB = [
+  {s:'STF',n:'Supremo Tribunal Federal',o:'Guarda da Constituição. Julga recursos extraordinários, ações de controle de constitucionalidade, reclamações e mandados de segurança contra atos de altas autoridades.',e:'É o campo de atuação predominante do escritório. Preparamos memoriais, despachamos com gabinetes, sustentamos oralmente e acompanhamos temas de repercussão geral que afetam nossos clientes.'},
+  {s:'STJ',n:'Superior Tribunal de Justiça',o:'Uniformiza a interpretação da lei federal. Julga recursos especiais, temas repetitivos e, agora, aplica o filtro de relevância para admitir recursos.',e:'Atuação constante em recursos especiais cíveis, empresariais e tributários. Recentemente, o STJ decidiu que honorários incidem sobre cobrança excedente em caso conduzido pelo escritório.'},
+  {s:'TSE',n:'Tribunal Superior Eleitoral e TREs',o:'Cúpula da Justiça Eleitoral. Decide sobre registro de candidaturas, prestação de contas, propaganda e cassação de mandatos.',e:'Assessoramos candidatos, partidos e coligações do registro à diplomação, com atuação no TSE e nos tribunais regionais.'},
+  {s:'TCU',n:'Tribunal de Contas da União',o:'Fiscaliza a aplicação de recursos federais. Conduz auditorias, tomadas de contas especiais e julga a regularidade de contratos e licitações.',e:'Defendemos gestores e empresas contratadas pela administração federal, com acompanhamento das sessões e despachos com ministros e auditores.'},
+  {s:'TCDF',n:'Tribunal de Contas do Distrito Federal',o:'Exerce o controle externo das contas do Distrito Federal, de seus órgãos e das empresas que com eles contratam.',e:'Atuação em defesas, recursos e representações no âmbito distrital, a partir do escritório no Lago Sul.'}
+];
+
+const POSTS = [
+  {h:'STJ decide que honorários incidem sobre cobrança excedente',k:'bruno',t:'atuou no caso',tipo:'Caso'},
+  {h:'TRF-5 afasta obrigação de transferir capela histórica',k:'jose',t:'representou a Diocese de Estância-SE',tipo:'Caso'},
+  {h:'Cresce o número de empresas em recuperação judicial',k:'rannery',t:'analisa o cenário',tipo:'Análise'},
+  {h:'Uniforme patrocinado de árbitros gera dúvida sobre direito de imagem',k:'matheus',t:'avalia julgamento do STJ',tipo:'Análise'},
+  {h:'20 estados já exigem escritura de cessão de precatórios',k:'maria',t:'avalia as novas diretrizes nacionais',tipo:'Análise'},
+  {h:'Ferramenta digital permite pesquisar imóveis em todo o país',k:'helena',t:'avalia os impactos da nova pesquisa patrimonial',tipo:'Análise'}
+];
+
+/* ---------- Hero: palavras ---------- */
+let iw = 0;
+$$('[data-palavras]').forEach(el=>{
+  el.innerHTML = el.textContent.trim().split(' ').map(w=>`<span class="w" style="--i:${iw++}">${esc(w)}</span>`).join(' ');
+});
+const img = $('.hero-foto img');
+const inicia = ()=>document.body.classList.add('aberto');
+if (img.complete) requestAnimationFrame(inicia); else { img.addEventListener('load',inicia,{once:true}); setTimeout(inicia,1800); }
+
+/* faixa com as áreas de atuação */
+const nomesFaixa = ['Tribunais superiores','Contencioso estratégico','Societário e M&A','Mercado de capitais','Tributário','Administrativo e regulatório','TCU e TCDF','Eleitoral','Proteção de dados','Agronegócio','Penal empresarial'];
+const umaVolta = nomesFaixa.map(n=>`<span>${n}</span><b></b>`).join('');
+$('#faixa').innerHTML = umaVolta + umaVolta;
+
+/* foto do hero: parallax ao rolar e leve resposta ao ponteiro */
+if (!reduz){
+  let px = 0, py = 0, sy = 0, raf;
+  const aplica = ()=>{ img.style.translate = `${px.toFixed(1)}px ${(py + sy).toFixed(1)}px`; };
+  addEventListener('scroll',()=>{ if (scrollY < innerHeight*1.2){ sy = scrollY * .28; cancelAnimationFrame(raf); raf = requestAnimationFrame(aplica); } },{passive:true});
+  if (matchMedia('(pointer:fine)').matches){
+    const hero = $('.hero');
+    hero.addEventListener('pointermove',e=>{
+      const r = hero.getBoundingClientRect();
+      px = -((e.clientX - r.left)/r.width - .5) * 22; py = -((e.clientY - r.top)/r.height - .5) * 14;
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(aplica);
+    });
+  }
+}
+
+/* ---------- Cabeçalho e menu ---------- */
+const topo = $('#topo'), wa = $('.wa-fixo');
+const aoRolar = ()=>{
+  const y = scrollY;
+  topo.classList.toggle('solido', y > 40);
+  wa.classList.toggle('visivel', y > innerHeight*.6);
+};
+addEventListener('scroll', aoRolar, {passive:true}); aoRolar();
+const menuBtn = $('.menu-btn');
+menuBtn.addEventListener('click',()=>{
+  const ab = document.body.classList.toggle('menu-aberto');
+  menuBtn.setAttribute('aria-expanded', ab); menuBtn.setAttribute('aria-label', ab?'Fechar menu':'Abrir menu');
+});
+$$('.nav a, .nav button').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-aberto');menuBtn.setAttribute('aria-expanded',false)}));
+
+/* ---------- Observador (desenho de linhas) ---------- */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } }),{threshold:.22, rootMargin:'0px 0px -6% 0px'});
+const observar = ()=> $$('[data-observa],[data-revela],.arco').forEach(el=>io.observe(el));
+
+/* ---------- Áreas ---------- */
+const ulA = $('#areas');
+ulA.innerHTML = AREAS.map((a,i)=>`
+<li class="area">
+  <button class="area-cab" aria-expanded="false" aria-controls="ar-${i}" id="ab-${i}">
+    <span class="area-nome">${a.n}</span>
+    <span class="area-resumo">${a.r}</span>
+    <span class="area-sinal" aria-hidden="true"></span>
+  </button>
+  <div class="area-corpo" id="ar-${i}" role="region" aria-labelledby="ab-${i}"><div>
+    <div class="area-in">
+      <div><p>${a.p}</p><ul>${a.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      <div>
+        <p class="quem">Quem conduz</p>
+        <div class="rostos">${a.q.map(k=>`<span class="rosto">${foto(k)?`<img src="${foto(k)}" alt="" loading="lazy">`:`<span class="ini">${iniciais(ADV[k].n)}</span>`}${ADV[k].s}</span>`).join('')}</div>
+        <button class="btn-area" data-abre-triagem data-area="${a.n}">Falar sobre ${a.n.split(',')[0].toLowerCase()}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg></button>
+      </div>
+    </div>
+  </div></div>
+</li>`).join('');
+$$('.area-cab',ulA).forEach(b=>b.addEventListener('click',()=>{
+  const li = b.parentElement, abrir = !li.classList.contains('aberta');
+  $$('.area.aberta',ulA).forEach(o=>{ if(o!==li){ o.classList.remove('aberta'); $('.area-cab',o).setAttribute('aria-expanded',false);} });
+  li.classList.toggle('aberta',abrir); b.setAttribute('aria-expanded',abrir);
+}));
+$$('.area-corpo',ulA).forEach(c=>c.setAttribute('inert',''));
+new MutationObserver(ms=>ms.forEach(m=>{ const c=$('.area-corpo',m.target); if(c) c.toggleAttribute('inert',!m.target.classList.contains('aberta')); }))
+  .observe(ulA,{subtree:true,attributes:true,attributeFilter:['class']});
+
+/* ---------- Tribunais ---------- */
+const nos = $('#nos'), painel = $('#painel'), eixo = $('#eixo-linha'), secTrib = $('#tribunais');
+nos.innerHTML = TRIB.map((t,i)=>`<li role="presentation"><button class="no" role="tab" id="tab-${i}" aria-controls="painel" aria-selected="false" tabindex="-1">
+  <span class="ponto" aria-hidden="true"></span><span class="sigla">${t.s}</span><span class="nome">${t.n}</span><span class="tempo" aria-hidden="true"><i></i></span></button></li>`).join('');
+let atualT = -1, timerT, visivelT = false, interagiu = false;
+const DUR = 7000;
+const mostraT = (i, foco)=>{
+  atualT = i;
+  $$('.no',nos).forEach((b,j)=>{ b.setAttribute('aria-selected', j===i); b.tabIndex = j===i?0:-1; const t=$('.tempo i',b); t.style.animation='none'; t.offsetWidth; t.style.animation=''; });
+  if (foco) $(`#tab-${i}`).focus();
+  painel.setAttribute('aria-labelledby',`tab-${i}`);
+  const t = TRIB[i];
+  painel.innerHTML = `<div class="painel-anim"><p class="painel-sigla" aria-hidden="true">${t.s}</p><p class="painel-nome">${t.n}</p></div>
+    <div class="painel-anim" style="animation-delay:.08s"><h3>O que se decide ali</h3><p>${t.o}</p><h3>O que fazemos</h3><p>${t.e}</p>
+    <button class="btn btn-cobre" data-abre-triagem data-fase="Processo no STF, STJ ou TSE"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Tenho um caso no ${t.s}</button></div>`;
+  eixo.style.setProperty('--p', (i+1)/TRIB.length);
+  agenda();
+};
+const agenda = ()=>{ clearTimeout(timerT); if(!interagiu && visivelT && !reduz) timerT = setTimeout(()=>mostraT((atualT+1)%TRIB.length), DUR); };
+nos.style.setProperty('--dur', DUR+'ms');
+$$('.no',nos).forEach((b,i)=>{
+  b.addEventListener('click',()=>{ interagiu = true; nos.classList.add('pausado'); mostraT(i); });
+  b.addEventListener('keydown',e=>{
+    const k = {ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];
+    if (k){ e.preventDefault(); interagiu = true; nos.classList.add('pausado'); mostraT((i+k+TRIB.length)%TRIB.length,true); }
+  });
+});
+if (reduz) nos.classList.add('pausado');
+new IntersectionObserver(([e])=>{ visivelT = e.isIntersecting; if (visivelT && atualT<0) mostraT(0); else agenda(); },{threshold:.35}).observe(secTrib);
+mostraT(0); visivelT=false; clearTimeout(timerT);
+
+/* colunata inspirada no Palácio do STF, em traço de cobre */
+(()=>{
+  const svg = $('#colunata'); let d = 'M0 70 H1440 M0 268 H1440 M0 276 H1440 ';
+  for (let x = 30; x < 1440; x += 120){
+    d += `M${x} 70 C${x+8} 150 ${x+44} 236 ${x+60} 268 C${x+76} 236 ${x+112} 150 ${x+120} 70 `;
+  }
+  svg.innerHTML = `<path d="${d}"/>`;
+})();
+
+/* ---------- Estante da equipe ---------- */
+const est = $('#estante');
+const ordem = ['jose','bruno','edson','eliseu','helena','lucas','luiz','maria','matheus','rannery','rodrigo','thiago','vanessa','vitoria'];
+est.innerHTML = ordem.map((k,i)=>{
+  const a = ADV[k];
+  return `<button class="lombada${i===0?' ativa':''}" role="listitem" aria-pressed="${i===0}" aria-label="${a.n}">
+    ${a.f?`<img src="${foto(k)}" alt="" loading="lazy">`:`<span class="sem-foto"><b>${iniciais(a.n)}</b></span>`}
+    <span class="vert" aria-hidden="true">${a.s}</span>
+    <span class="info"><strong>${a.n}</strong><em>Áreas de atuação</em><span>${a.a}</span></span>
+  </button>`;
+}).join('');
+const ativa = b=>{ $$('.lombada',est).forEach(x=>{ x.classList.toggle('ativa',x===b); x.setAttribute('aria-pressed',x===b); }); };
+$$('.lombada',est).forEach(b=>{
+  b.addEventListener('click',()=>ativa(b));
+  b.addEventListener('focus',()=>ativa(b));
+  b.addEventListener('mouseenter',()=>{ if(matchMedia('(min-width:761px) and (pointer:fine)').matches) ativa(b); });
+});
+
+/* ---------- Posts ---------- */
+$('#posts').innerHTML = POSTS.map(p=>{
+  const a = ADV[p.k];
+  return `<a class="post" href="https://www.instagram.com/eduardoferraoadvogados/" target="_blank" rel="noopener" data-revela>
+    <span class="tipo">${p.tipo}</span>
+    <span class="marca" aria-hidden="true"><span class="l">EDUARDO FERRÃO</span><span class="m"></span><span class="l l2">ADVOGADOS ASSOCIADOS</span></span>
+    <h3>${p.h}</h3>
+    <span class="autor"><p><b>${a.s}</b>${p.t}</p>${a.f?`<img src="${foto(p.k)}" alt="" loading="lazy">`:`<span class="ini">${iniciais(a.n)}</span>`}</span>
+    <span class="rodape">eduardoferrao.adv.br</span>
+  </a>`;
+}).join('');
+
+observar();
+$('#ano').textContent = new Date().getFullYear();
+
+/* ---------- Formulário de qualificação → WhatsApp ---------- */
+const dlg = $('#triagem'), form = $('#tri-form'), btnSeg = $('#tri-seguir'), btnVol = $('#tri-voltar');
+const OPC_AREAS = AREAS.map(a=>a.n).concat(['Outro assunto']);
+$('#op-areas').innerHTML = OPC_AREAS.map(n=>`<label class="opcao"><input type="radio" name="area" value="${n}"><span>${n}</span></label>`).join('');
+let etapa = 1, ultimoFoco = null;
+const TOTAL = 5;
+const valor = n => (form.elements[n] && form.elements[n].value || '').trim();
+const vaiPara = n=>{
+  etapa = n;
+  $$('.etapa',form).forEach(e=>e.classList.toggle('atual', +e.dataset.etapa===n));
+  $$('.progresso i',dlg).forEach((p,i)=>p.classList.toggle('ok', i < Math.min(n,TOTAL)));
+  btnVol.hidden = n===1 || n===6;
+  btnSeg.hidden = n===6;
+  $('.tri-pe',dlg).hidden = n===6;
+  btnSeg.className = n===5 ? 'btn btn-wa' : 'btn btn-cobre';
+  btnSeg.innerHTML = n===5 ? '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ic-wa"/></svg>Abrir conversa no WhatsApp' : 'Continuar';
+  $$('.erro',form).forEach(e=>e.textContent='');
+  if (n===5) montaResumo();
+  const alvo = $(`.etapa[data-etapa="${n}"]`,form);
+  const primeiro = $('input:checked, input, textarea, a',alvo);
+  if (primeiro && n!==6) setTimeout(()=>primeiro.focus({preventScroll:true}),60);
+  form.scrollTop = 0;
+};
+const erro = msg => { $(`.etapa[data-etapa="${etapa}"] .erro`,form).textContent = msg; };
+const valida = ()=>{
+  if (etapa===1){
+    if (valor('nome').length < 2) { erro('Informe seu nome para continuarmos.'); $('#f-nome').focus(); return false; }
+    if (!valor('perfil')) { erro('Escolha em nome de quem você fala.'); return false; }
+  }
+  if (etapa===2 && !valor('area')) { erro('Escolha a área mais próxima do seu assunto.'); return false; }
+  if (etapa===3 && !valor('fase')) { erro('Escolha a fase em que o caso está.'); return false; }
+  if (etapa===4 && !valor('prazo')) { erro('Informe se há prazo correndo.'); return false; }
+  return true;
+};
+const dados = ()=>[
+  ['Nome',valor('nome')],['Perfil',valor('perfil')],['Assunto',valor('area')],['Fase',valor('fase')],['Prazo',valor('prazo')],['Cidade',valor('cidade')],['Resumo',valor('resumo')]
+].filter(([,v])=>v);
+const montaResumo = ()=>{ $('#resumo').innerHTML = dados().map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join(''); };
+const mensagem = ()=>{
+  const d = Object.fromEntries(dados());
+  let m = `Olá, Eduardo Ferrão Advogados. Meu nome é ${d.Nome} (${d.Perfil}).\n\n`;
+  m += `*Assunto:* ${d.Assunto}\n*Fase do caso:* ${d.Fase}\n*Prazo:* ${d.Prazo}\n`;
+  if (d.Cidade) m += `*Cidade:* ${d.Cidade}\n`;
+  if (d.Resumo) m += `\n*Resumo:* ${d.Resumo}\n`;
+  m += `\nGostaria de agendar uma conversa.`;
+  return m;
+};
+btnSeg.addEventListener('click',()=>{
+  if (!valida()) return;
+  if (etapa < 5) return vaiPara(etapa+1);
+  const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensagem())}`;
+  $('#wa-link').href = url;
+  window.open(url,'_blank','noopener');
+  vaiPara(6);
+});
+btnVol.addEventListener('click',()=>vaiPara(Math.max(1,etapa-1)));
+$('#tri-refazer').addEventListener('click',()=>{ form.reset(); vaiPara(1); });
+form.addEventListener('submit',e=>{e.preventDefault(); btnSeg.click();});
+form.addEventListener('keydown',e=>{ if(e.key==='Enter' && e.target.tagName==='INPUT'){ e.preventDefault(); btnSeg.click(); } });
+form.addEventListener('change',e=>{
+  if (e.target.type==='radio'){
+    $(`.etapa[data-etapa="${etapa}"] .erro`,form).textContent='';
+    if ((etapa===2 || etapa===3) && !reduz) setTimeout(()=>{ if(valida()) vaiPara(etapa+1); },320);
+  }
+});
+const abre = (origem)=>{
+  ultimoFoco = document.activeElement;
+  const area = origem && origem.dataset.area, fase = origem && origem.dataset.fase;
+  if (etapa===6){ form.reset(); }
+  if (area){ const r = $(`input[name="area"][value="${CSS.escape(area)}"]`,form); if (r) r.checked = true; }
+  if (fase){ const r = $(`input[name="fase"][value="${CSS.escape(fase)}"]`,form); if (r) r.checked = true; }
+  vaiPara(1);
+  dlg.showModal();
+  document.body.style.overflow='hidden';
+};
+const fecha = ()=>{ dlg.close(); };
+dlg.addEventListener('close',()=>{ document.body.style.overflow=''; if (ultimoFoco) ultimoFoco.focus({preventScroll:true}); });
+dlg.addEventListener('click',e=>{ if (e.target===dlg) fecha(); });
+$$('[data-fecha]',dlg).forEach(b=>b.addEventListener('click',fecha));
+document.addEventListener('click',e=>{
+  const g = e.target.closest('[data-abre-triagem]');
+  if (g){ e.preventDefault(); abre(g); }
+});
+})();
+</script>
+</body>
+</html>
